@@ -1,0 +1,168 @@
+{
+  "selected_samples": [
+    "tud_29060-sml",
+    "tud_29045-sml",
+    "tud_29036-sml"
+  ],
+  "selection_rule": "top 3 by corner_density_per_100px + lower_region_corners + 0.5*concave_turn_sum_deg (src/sample_selection.py)",
+  "complexity_metrics": {
+    "tud_29000-sml": {
+      "n_vertices": 514,
+      "mean_edge_px": 1.0773628443342746,
+      "corner_count_ge_30deg": 126,
+      "corner_density_per_100px": 22.75335445802411,
+      "max_abs_turn_deg": 90.00000000000001,
+      "lower_region_vertex_share": 0.4474708171206226,
+      "lower_region_corners": 48,
+      "concave_turn_sum_deg": 3150.0,
+      "circularity": 0.40183848478690903,
+      "arc_length_steps_per_D": 2.201087999407114
+    },
+    "tud_29014-sml": {
+      "n_vertices": 505,
+      "mean_edge_px": 1.0844831622265918,
+      "corner_count_ge_30deg": 155,
+      "corner_density_per_100px": 28.302024757962712,
+      "max_abs_turn_deg": 135.00000000000003,
+      "lower_region_vertex_share": 0.46732673267326735,
+      "lower_region_corners": 30,
+      "concave_turn_sum_deg": 4229.999999999999,
+      "circularity": 0.3822250583469729,
+      "arc_length_steps_per_D": 2.1963788845037544
+    },
+    "tud_29036-sml": {
+      "n_vertices": 542,
+      "mean_edge_px": 1.076423166489501,
+      "corner_count_ge_30deg": 173,
+      "corner_density_per_100px": 29.6526683760324,
+      "max_abs_turn_deg": 180.0,
+      "lower_region_vertex_share": 0.47232472324723246,
+      "lower_region_corners": 62,
+      "concave_turn_sum_deg": 4499.999999999999,
+      "circularity": 0.3123313526578806,
+      "arc_length_steps_per_D": 2.2802111375612584
+    },
+    "tud_29045-sml": {
+      "n_vertices": 511,
+      "mean_edge_px": 1.1191573261621235,
+      "corner_count_ge_30deg": 197,
+      "corner_density_per_100px": 34.44722042075039,
+      "max_abs_turn_deg": 135.0,
+      "lower_region_vertex_share": 0.47162426614481406,
+      "lower_region_corners": 96,
+      "concave_turn_sum_deg": 4995.0,
+      "circularity": 0.40512698969202526,
+      "arc_length_steps_per_D": 2.1739957425954923
+    },
+    "tud_29060-sml": {
+      "n_vertices": 488,
+      "mean_edge_px": 1.1086461802945826,
+      "corner_count_ge_30deg": 200,
+      "corner_density_per_100px": 36.967255456097945,
+      "max_abs_turn_deg": 135.0,
+      "lower_region_vertex_share": 0.47540983606557374,
+      "lower_region_corners": 82,
+      "concave_turn_sum_deg": 5355.0,
+      "circularity": 0.3990129197936794,
+      "arc_length_steps_per_D": 2.1083700513480346
+    },
+    "tud_29091-sml": {
+      "n_vertices": 488,
+      "mean_edge_px": 1.0831822317880395,
+      "corner_count_ge_30deg": 166,
+      "corner_density_per_100px": 31.404127989129886,
+      "max_abs_turn_deg": 135.0,
+      "lower_region_vertex_share": 0.48155737704918034,
+      "lower_region_corners": 42,
+      "concave_turn_sum_deg": 4184.999999999999,
+      "circularity": 0.3984748237334646,
+      "arc_length_steps_per_D": 2.109000014962189
+    },
+    "tud_29092-sml": {
+      "n_vertices": 502,
+      "mean_edge_px": 1.0759116488811251,
+      "corner_count_ge_30deg": 160,
+      "corner_density_per_100px": 29.623724209422402,
+      "max_abs_turn_deg": 135.00000000000003,
+      "lower_region_vertex_share": 0.4701195219123506,
+      "lower_region_corners": 52,
+      "concave_turn_sum_deg": 3959.9999999999995,
+      "circularity": 0.4594201827546629,
+      "arc_length_steps_per_D": 2.1598641064112445
+    },
+    "tud_car-pic1-sml": {
+      "n_vertices": 474,
+      "mean_edge_px": 1.069909462003898,
+      "corner_count_ge_30deg": 131,
+      "corner_density_per_100px": 25.831279919634053,
+      "max_abs_turn_deg": 90.00000000000001,
+      "lower_region_vertex_share": 0.4641350210970464,
+      "lower_region_corners": 42,
+      "concave_turn_sum_deg": 3375.0,
+      "circularity": 0.502727093419968,
+      "arc_length_steps_per_D": 2.1591004296042917
+    },
+    "tud_car-pic101-sml": {
+      "n_vertices": 445,
+      "mean_edge_px": 1.0921508824155874,
+      "corner_count_ge_30deg": 142,
+      "corner_density_per_100px": 29.21767758770904,
+      "max_abs_turn_deg": 135.0,
+      "lower_region_vertex_share": 0.4764044943820225,
+      "lower_region_corners": 49,
+      "concave_turn_sum_deg": 3779.9999999999995,
+      "circularity": 0.48546445073967676,
+      "arc_length_steps_per_D": 2.1146168401665153
+    },
+    "tud_car-pic109-sml": {
+      "n_vertices": 444,
+      "mean_edge_px": 1.0895596891617505,
+      "corner_count_ge_30deg": 146,
+      "corner_density_per_100px": 30.179973809586542,
+      "max_abs_turn_deg": 135.0,
+      "lower_region_vertex_share": 0.4797297297297297,
+      "lower_region_corners": 58,
+      "concave_turn_sum_deg": 4004.9999999999995,
+      "circularity": 0.5317514081100562,
+      "arc_length_steps_per_D": 2.2594030154383464
+    }
+  },
+  "densities_m": [
+    16,
+    64,
+    256
+  ],
+  "methods": [
+    "TEMP_SciPy_Periodic_Spline",
+    "D_LIN_Periodic_Linear"
+  ],
+  "baseline": {
+    "q": 4096,
+    "R": 2048
+  },
+  "variants": {
+    "q_doubled": {
+      "q": 8192,
+      "R": 2048
+    },
+    "R_doubled": {
+      "q": 4096,
+      "R": 4096
+    }
+  },
+  "targets": {
+    "delta_distance_normalized": "max(1e-4, 2% of baseline)",
+    "delta_iou": "1e-3"
+  },
+  "n_checks": 36,
+  "n_failed": 0,
+  "max_delta_distance_normalized": 5.028136112186429e-06,
+  "max_delta_iou": 0.0007497385036272508,
+  "max_distance_change_pct": 0.8512341601678066,
+  "iou_independent_of_R": true,
+  "status": "STABLE",
+  "final_settings": {
+    "q": 4096,
+    "R": 2048
+  }
+}

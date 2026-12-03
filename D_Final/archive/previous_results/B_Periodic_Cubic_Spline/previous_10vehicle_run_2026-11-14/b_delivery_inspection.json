@@ -1,0 +1,66 @@
+{
+  "source": "/sessions/focused-peaceful-johnson/mnt/Goup Project/B_Delivery_to_D.zip",
+  "source_kind": "zip",
+  "curves_subdir": "outputs/curves",
+  "prefix": "B_Delivery_to_D/",
+  "n_npy_members": 50,
+  "n_json_members": 50,
+  "n_unpaired": 0,
+  "unpaired": [],
+  "n_records_built": 50,
+  "n_errors": 0,
+  "errors": [],
+  "n_warnings": 0,
+  "warnings": [],
+  "vocabulary_observed": {
+    "methods": {
+      "B_Periodic_Cubic_Spline": 50
+    },
+    "coordinate_spaces": {
+      "pixel": 50
+    },
+    "statuses": {
+      "ok": 50
+    },
+    "dtypes": {
+      "float64": 50
+    },
+    "shapes": {
+      "(4096, 2)": 50
+    },
+    "q": {
+      "4096": 50
+    },
+    "orders": {
+      "['x', 'y']": 50
+    },
+    "solver": {
+      "dense_palu_partial_pivot": 50
+    }
+  },
+  "sample_ids": [
+    "tud_29000-sml",
+    "tud_29014-sml",
+    "tud_29036-sml",
+    "tud_29045-sml",
+    "tud_29060-sml",
+    "tud_29091-sml",
+    "tud_29092-sml",
+    "tud_car-pic1-sml",
+    "tud_car-pic101-sml",
+    "tud_car-pic109-sml"
+  ],
+  "m_values": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "n_samples": 10,
+  "n_settings": 50,
+  "complete_grid": true,
+  "missing_settings": [],
+  "unknown_sample_ids": [],
+  "duplicated_settings": []
+}

@@ -1,0 +1,6 @@
+[qa] 1460 checks over 20 samples — 1453 pass / 0 fail / 7 warn
+[qa] wrote E:\university\uic\Numerical Computation\Goup Project\D_Final\results\dataset_qa.csv (1460 rows, 7 non-PASS)
+[qa] wrote E:\university\uic\Numerical Computation\Goup Project\D_Final\results\dataset_summary.json
+[qa] wrote E:\university\uic\Numerical Computation\Goup Project\D_Final\reports\dataset_qa_report.md
+[qa] wrote 20 visual QA figures -> E:\university\uic\Numerical Computation\Goup Project\D_Final\figures\qa
+[qa] PASS: 1453/1460 checks (7 warnings)

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-03T09:07:24.078162+00:00",
+  "python": "3.12.4",
+  "system": "Windows-11-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "matplotlib": "3.8.4",
+  "b_root": "C:\\Users\\陈泓逸\\Desktop\\UIC\\UIC\\7学期\\Numerical Computation (1001)\\GP\\B_Delivery_to_D_updated",
+  "q": 16384,
+  "ms": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "b_periodic_spline_sha256": "19b63326a8049972119360f2e029bfddc599b1f9877da6c53837835947466426",
+  "b_linear_system_sha256": "ea2015ced512aa696cc01ab4091b081bbbd082fdfc2facc533d23b3ea67799fb",
+  "c_analytic_sha256": "817d113d35eadea178fc9c18ac9fbdb9e08702719a82fa0309123be035cdc48a",
+  "c_validation_sha256": "d1488aa95254470c24b5bd8b1e00a03fe80ea03fe8cf0cf27337fc569590aac7",
+  "c_conditioning_sha256": "fb4ee0a6f44bb8257cd05cd6cce92b0afa73d07bcf40d6855375bfe68f8d1181"
+}

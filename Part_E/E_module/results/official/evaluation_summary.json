@@ -1,0 +1,24 @@
+{
+  "sample_count": 20,
+  "case_count": 200,
+  "methods": [
+    "B_Periodic_Cubic_Spline",
+    "E_Periodic_Linear"
+  ],
+  "m_values": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "q_values": [
+    4096
+  ],
+  "R": 2048,
+  "validity_counts": {
+    "valid": 195,
+    "valid_with_warnings": 5
+  },
+  "metrics_na_count": 0
+}

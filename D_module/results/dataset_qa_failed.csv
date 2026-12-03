@@ -1,0 +1,2 @@
+sample_id,check,status,detail
+tud_29036-sml,contour_is_simple_closed_curve,WARN,"crossings=0, tangencies=3, detector=shapely"

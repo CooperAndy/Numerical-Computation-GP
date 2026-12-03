@@ -1,0 +1,14 @@
+{
+  "pivot_permutation": [
+    1,
+    2,
+    0
+  ],
+  "pa_minus_lu_inf": 0.0,
+  "diamond_second_derivative_error": 7.105427357601002e-15,
+  "diamond_midpoint_position": [
+    0.6875,
+    0.6875
+  ],
+  "status": "passed"
+}

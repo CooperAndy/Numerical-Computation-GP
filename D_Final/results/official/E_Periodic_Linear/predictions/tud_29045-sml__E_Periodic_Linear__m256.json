@@ -1,0 +1,15 @@
+{
+  "sample_id": "tud_29045-sml",
+  "method": "E_Periodic_Linear",
+  "m": 256,
+  "q": 4096,
+  "coordinate_system": "pixel",
+  "status": "ok",
+  "notes": "normalized fit, converted back to original image pixels",
+  "dtype": "float64",
+  "shape": [
+    4096,
+    2
+  ],
+  "endpoint_duplicated": false
+}

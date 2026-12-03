@@ -1,0 +1,2 @@
+method,n_settings,n_vehicles,mean_distance_normalized,mean_iou,n_invalid,n_flagged,n_metrics_na,n_failures,failure_rate
+E_Periodic_Linear,100,20,0.0022344139503380016,0.977987259199827,0,0,0,0,0.0

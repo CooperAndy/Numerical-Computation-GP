@@ -1,0 +1,77 @@
+{
+  "source": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\results\\official\\B_Periodic_Cubic_Spline\\predictions",
+  "source_kind": "directory",
+  "curves_subdir": "",
+  "prefix": "",
+  "n_npy_members": 100,
+  "n_json_members": 100,
+  "n_unpaired": 0,
+  "unpaired": [],
+  "n_records_built": 100,
+  "n_errors": 0,
+  "errors": [],
+  "n_warnings": 0,
+  "warnings": [],
+  "vocabulary_observed": {
+    "methods": {
+      "B_Periodic_Cubic_Spline": 100
+    },
+    "coordinate_spaces": {
+      "pixel": 100
+    },
+    "statuses": {
+      "ok": 100
+    },
+    "dtypes": {
+      "float64": 100
+    },
+    "shapes": {
+      "(4096, 2)": 100
+    },
+    "q": {
+      "4096": 100
+    },
+    "orders": {
+      "['x', 'y']": 100
+    },
+    "solver": {
+      "dense_palu_partial_pivot": 100
+    }
+  },
+  "sample_ids": [
+    "tud_29000-sml",
+    "tud_29014-sml",
+    "tud_29036-sml",
+    "tud_29045-sml",
+    "tud_29060-sml",
+    "tud_29091-sml",
+    "tud_29092-sml",
+    "tud_354002-sml",
+    "tud_354072-sml",
+    "tud_car-pic1-sml",
+    "tud_car-pic101-sml",
+    "tud_car-pic109-sml",
+    "tud_car-pic111-sml",
+    "tud_car-pic115-sml",
+    "tud_car-pic116-sml",
+    "tud_car-pic117-sml",
+    "tud_car-pic118-sml",
+    "tud_car-pic119-sml",
+    "tud_car-pic120-sml",
+    "tud_car-pic122-sml"
+  ],
+  "m_values": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "n_samples": 20,
+  "n_settings": 100,
+  "complete_grid": true,
+  "missing_settings": [],
+  "unknown_sample_ids": [],
+  "duplicated_settings": [],
+  "producer_validation_summary": null
+}

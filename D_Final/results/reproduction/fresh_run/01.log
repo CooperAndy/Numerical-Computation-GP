@@ -1,0 +1,8 @@
+........................................................................ [ 30%]
+........................................................................ [ 60%]
+........................................................................ [ 90%]
+......................s.                                                 [100%]
+- generated xml file: C:\Users\a1369\Documents\Codex\2026-12-02\e-university-uic-numerical-computation-goup\work\fresh\D_Final\results\reproduction\fresh_run\pytest.xml -
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_tracing_artefacts.py:121: regenerated B output not present
+239 passed, 1 skipped in 171.26s (0:02:51)

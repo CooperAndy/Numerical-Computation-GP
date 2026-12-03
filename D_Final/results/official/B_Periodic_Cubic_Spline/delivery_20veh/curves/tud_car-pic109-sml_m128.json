@@ -1,0 +1,73 @@
+{
+  "sample_id": "tud_car-pic109-sml",
+  "vehicle_group_id": "car-pic109-sml",
+  "method": "periodic_cubic_spline",
+  "solver": "dense_palu_partial_pivot",
+  "m": 128,
+  "q": 4096,
+  "period": 1.0,
+  "query_grid": {
+    "start": 0.0,
+    "stop": 1.0,
+    "endpoint": false,
+    "formula": "t_j = j / q"
+  },
+  "curve_file": "tud_car-pic109-sml_m128.npy",
+  "shape": [
+    4096,
+    2
+  ],
+  "dtype": "float64",
+  "coordinate_space": "original_image_pixels",
+  "coordinate_order": [
+    "x",
+    "y"
+  ],
+  "origin_and_axes": "top-left origin, x rightward, y downward",
+  "close_last_to_first": true,
+  "duplicate_endpoint": false,
+  "transform": {
+    "x_c": 129.0,
+    "y_c": 102.5,
+    "D": 196.51208614230322,
+    "width": 248,
+    "height": 186,
+    "bbox": [
+      37.0,
+      68.0,
+      221.0,
+      137.0
+    ],
+    "note": "normalize: (x - x_c)/D , (y - y_c)/D ; inverse: x*D + x_c"
+  },
+  "node_t_path_in_reference_v2": "nodes/car-pic109-sml_nodes_t_m128.npy",
+  "node_xy_path_in_reference_v2": "nodes/car-pic109-sml_nodes_xy_m128.npy",
+  "transform_path_in_reference_v2": "nodes/car-pic109-sml_transform.json",
+  "source_image_path_in_a_delivery": "images/car-pic109-sml.png",
+  "reference_contour_path_in_reference_v2": "contours/car-pic109-sml_contour.npy",
+  "reference_mask_path_in_reference_v2": "masks_ext/car-pic109-sml_mask_ext.png",
+  "validation": {
+    "pa_minus_lu_inf": 9.140056613407593e-19,
+    "pa_minus_lu_relative_inf": 1.9498787441936197e-17,
+    "coefficient_residual_inf_xy": [
+      1.7763568394002505e-15,
+      3.552713678800501e-15
+    ],
+    "backward_error_xy": [
+      4.83108446851168e-17,
+      7.365193971443251e-17
+    ],
+    "max_node_error_normalized": 0.0,
+    "all_joins_c0_c1_c2_max_component": [
+      3.469446951953614e-18,
+      8.881784197001252e-16,
+      1.1368683772161603e-13
+    ],
+    "seam_c0_c1_c2_max_component": [
+      0.0,
+      1.1102230246251565e-16,
+      0.0
+    ],
+    "status": "passed"
+  }
+}

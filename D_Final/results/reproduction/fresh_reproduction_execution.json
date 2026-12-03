@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python",
+    "experiments/reproduce.py",
+    "--out-dir",
+    "results/reproduction/fresh_run"
+  ],
+  "exit_code": 0,
+  "seconds": 800.8830919000029
+}

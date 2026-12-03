@@ -1,0 +1,20 @@
+E0 | Python 3.12.3 | NumPy 1.26.4 | SciPy 1.13.1
+LU lecture example: ||PA-LU||inf=0.000e+00, RHS residuals=(0.000e+00, 0.000e+00)
+Hand checks: Chapter 4 natural piece and periodic diamond passed
+constant x (m=16): node=0.000e+00, SciPy=2.637e-16, residual=(0.000e+00, 4.441e-16), eta=(zero system, 1.447e-18)
+  all joins C0/C1/C2  1.110e-16  1.776e-15  2.842e-14
+  seam only C0/C1/C2  1.110e-16  1.776e-15  0.000e+00
+circle (m=16): node=0.000e+00, SciPy=2.483e-16, residual=(1.776e-15, 1.776e-15), eta=(5.999e-17, 5.999e-17)
+  all joins C0/C1/C2  5.551e-17  8.882e-16  2.297e-15
+  seam only C0/C1/C2  0.000e+00  8.882e-16  4.441e-16
+ellipse (m=16): node=0.000e+00, SciPy=4.578e-16, residual=(3.553e-15, 1.776e-15), eta=(5.999e-17, 5.999e-17)
+  all joins C0/C1/C2  5.551e-17  1.776e-15  3.553e-15
+  seam only C0/C1/C2  0.000e+00  8.882e-16  4.441e-16
+nonuniform ellipse (m=16): node=0.000e+00, SciPy=4.578e-16, residual=(7.105e-15, 3.553e-15), eta=(8.064e-17, 8.908e-17)
+  all joins C0/C1/C2  1.110e-16  1.776e-15  7.105e-15
+  seam only C0/C1/C2  0.000e+00  8.882e-16  1.279e-15
+ellipse at largest planned node count (m=256): node=0.000e+00, SciPy=4.441e-16, residual=(4.441e-16, 2.220e-16), eta=(1.200e-16, 1.200e-16)
+  all joins C0/C1/C2  2.435e-18  1.776e-15  2.873e-16
+  seam only C0/C1/C2  0.000e+00  8.882e-16  1.388e-16
+Periodic query wrapping and 17 invalid input cases passed
+E0 passed

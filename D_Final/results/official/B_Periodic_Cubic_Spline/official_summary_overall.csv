@@ -1,0 +1,2 @@
+method,n_settings,n_vehicles,mean_distance_normalized,mean_iou,n_invalid,n_flagged,n_metrics_na,n_failures,failure_rate
+B_Periodic_Cubic_Spline,100,20,0.0019553722512593626,0.9805363123005109,0,5,0,0,0.0

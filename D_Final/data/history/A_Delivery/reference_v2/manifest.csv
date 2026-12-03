@@ -1,0 +1,11 @@
+sample_id,contour_path,mask_ext_path,n_contour_pts,D,x_c,y_c,include_status,notes
+tud_29000-sml,contours/29000-sml_contour.npy,masks_ext/29000-sml_mask_ext.png,515,233.521,125.0,77.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29014-sml,contours/29014-sml_contour.npy,masks_ext/29014-sml_mask_ext.png,506,229.924,124.5,117.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29036-sml,contours/29036-sml_contour.npy,masks_ext/29036-sml_mask_ext.png,543,237.697,131.0,122.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29045-sml,contours/29045-sml_contour.npy,masks_ext/29045-sml_mask_ext.png,512,235.051,118.5,82.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29060-sml,contours/29060-sml_contour.npy,masks_ext/29060-sml_mask_ext.png,489,231.458,135.5,92.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29091-sml,contours/29091-sml_contour.npy,masks_ext/29091-sml_mask_ext.png,489,231.389,120.5,120.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_29092-sml,contours/29092-sml_contour.npy,masks_ext/29092-sml_mask_ext.png,503,232.422,118.0,84.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_car-pic1-sml,contours/car-pic1-sml_contour.npy,masks_ext/car-pic1-sml_mask_ext.png,475,219.536,122.0,100.0,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_car-pic101-sml,contours/car-pic101-sml_contour.npy,masks_ext/car-pic101-sml_mask_ext.png,446,210.44,138.0,111.5,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256
+tud_car-pic109-sml,contours/car-pic109-sml_contour.npy,masks_ext/car-pic109-sml_mask_ext.png,445,196.512,129.0,102.5,included,outer contour traced on hole-filled mask; arc-length nodes for m=16/32/64/128/256

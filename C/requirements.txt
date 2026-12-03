@@ -1,0 +1,5 @@
+# Prefer the same numerical environment used by B. B pinned NumPy 1.26.4 and SciPy 1.13.1.
+# These compatible ranges allow modern Python when B's old pins cannot install.
+numpy>=1.26,<3
+scipy>=1.13,<2
+matplotlib>=3.8,<4

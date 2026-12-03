@@ -1,0 +1,12 @@
+{
+  "m_values": [16, 32, 64, 128, 256],
+  "vehicle_q": 4096,
+  "analytic_q": 16384,
+  "q_scan_fixed_m": 64,
+  "q_values": [512, 1024, 2048, 4096, 8192, 16384],
+  "R": 2048,
+  "warmups": 3,
+  "repeats": 20,
+  "dtype": "float64",
+  "methods": ["B_Periodic_Cubic_Spline", "E_Periodic_Linear"]
+}

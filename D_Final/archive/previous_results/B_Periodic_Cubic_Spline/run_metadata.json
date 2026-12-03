@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-11-15T10:51:51+0800",
+  "source": "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/results/official/B_Periodic_Cubic_Spline/delivery_20veh",
+  "source_kind": "directory",
+  "source_sha256": null,
+  "R": 2048,
+  "q_observed": [
+    4096
+  ],
+  "n_settings": 100,
+  "wall_time_s": 41.29209416499725,
+  "adapter": {
+    "module": "src/adapters/b_adapter.py",
+    "records_built": 100,
+    "bitwise_identical": [
+      100,
+      100
+    ],
+    "coordinate_spaces_observed": {
+      "pixel": 100
+    },
+    "statuses_observed": {
+      "ok": 100
+    }
+  },
+  "environment": {
+    "python": "3.10.12",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "system": {
+      "os": "Linux",
+      "release": "6.8.0-138-generic",
+      "machine": "x86_64"
+    },
+    "executable": "/usr/bin/python3",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.9",
+      "pandas": "2.3.3",
+      "Pillow": "12.3.0",
+      "shapely": "2.1.2",
+      "pytest": "9.2.0"
+    }
+  },
+  "method_id": "B_Periodic_Cubic_Spline",
+  "out_dir_rel": "results/official/B_Periodic_Cubic_Spline",
+  "n_vehicles": 20,
+  "note": "B's algorithm was NOT re-run and its files were NOT modified; D read the delivered .npy/.json read-only and evaluated them with src/pipeline.evaluate_reconstruction, the same code path as the prototype pilot.",
+  "comparison_with_prototype": {
+    "n_settings_paired": 50,
+    "n_vehicles": 10,
+    "mean_delta_distance_proto_minus_B": -5.3615965833753163e-17,
+    "n_B_better_settings": 1,
+    "n_proto_better_settings": 49,
+    "n_tie": 0,
+    "mean_iou_delta_B_minus_proto": -1.9984014443252817e-17,
+    "n_vehicle_B_better": 0,
+    "n_vehicle_proto_better": 10,
+    "wilcoxon_stat_per_vehicle": 0.0,
+    "wilcoxon_p_per_vehicle": 0.001953125,
+    "wilcoxon_p_all_settings": 8.025661325646563e-10,
+    "caveat": "the 5 densities are repeated measures on the same vehicles; the per-vehicle statistic is the defensible one, the 50-setting one over-counts"
+  },
+  "cross_validation_vs_independent_scipy": {
+    "n_curves": 100,
+    "max_deviation_px": 1.1368683772161603e-13,
+    "median_of_per_curve_max_px": 6.355287432313019e-14,
+    "max_deviation_over_D": 5.226663407981097e-16,
+    "identical_to_scipy_bitwise": false,
+    "interpretation": "agreement at machine precision (relative ~1e-16 on coordinates of order 1e2 px) is the expected outcome for two implementations of the SAME unique periodic cubic interpolant; it validates B's LU solver against an independent reference and means the prototype-vs-B metric comparison below is a numerical-identity check, not a method comparison."
+  },
+  "reference_root": "/sessions/focused-peaceful-johnson/mnt/Goup Project/A_Delivery_updated/reference_v2"
+}

@@ -1,0 +1,23 @@
+candidate,vehicle_group_id,reason,status
+29000-sml-lt,29000,mirror of included vehicle,excluded_duplicate
+29014-sml-lt,29014,mirror of included vehicle,excluded_duplicate
+29036-sml-lt,29036,mirror of included vehicle,excluded_duplicate
+29045-sml-lt,29045,mirror of included vehicle,excluded_duplicate
+29060-sml2,29060,alternate view/paired variant of included vehicle,excluded_duplicate
+29091-sml2,29091,alternate view/paired variant of included vehicle,excluded_duplicate
+29092-sml-lt,29092,mirror of included vehicle,excluded_duplicate
+car-pic1-sml-lt,car-pic1-sml,mirror of included vehicle,excluded_duplicate
+car-pic101-sml-lt,car-pic101-sml,mirror of included vehicle,excluded_duplicate
+car-pic109-sml-lt,car-pic109-sml,mirror of included vehicle,excluded_duplicate
+354002-sml2,354002,alternate view/paired variant of included vehicle,excluded_duplicate
+354072-sml-lt,354072,mirror of included vehicle,excluded_duplicate
+car-pic111-sml2,car-pic111-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic115-sml2,car-pic115-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic116-sml2,car-pic116-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic117-sml2,car-pic117-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic118-sml-lt,car-pic118-sml,mirror of included vehicle,excluded_duplicate
+car-pic119-sml2,car-pic119-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic120-sml2,car-pic120-sml,alternate view/paired variant of included vehicle,excluded_duplicate
+car-pic121-sml,car-pic121-sml,person occludes vehicle and splits visible outer silhouette,excluded_ineligible
+car-pic121-sml2,car-pic121-sml,alternate view/paired variant of ineligible vehicle group,excluded_ineligible
+car-pic122-sml-lt,car-pic122-sml,mirror of included vehicle,excluded_duplicate

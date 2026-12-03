@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "--junitxml=results/reproduction/fresh_run/pytest_final.xml",
+    "--basetemp=.pytest-tmp-final"
+  ],
+  "exit_code": 0,
+  "seconds": 131.70506840000598
+}

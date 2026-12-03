@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "requirements.txt"
+  ],
+  "exit_code": 0,
+  "seconds": 128.7806219999984
+}

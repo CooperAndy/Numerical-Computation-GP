@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-11-12T23:19:57+0800",
+  "environment": {
+    "python": "3.10.12",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "system": {
+      "os": "Linux",
+      "release": "6.8.0-138-generic",
+      "machine": "x86_64"
+    },
+    "executable": "/usr/bin/python3",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.9",
+      "pandas": "2.3.3",
+      "Pillow": "12.3.0",
+      "shapely": "2.1.2",
+      "pytest": "9.2.0"
+    }
+  },
+  "environment_note": "versions were captured from the interpreter that produced these files; compare with environment.lock.json using `python experiments/report_environment.py --check`",
+  "wall_time_s": 35.48243994800032,
+  "n_settings": 100,
+  "deterministic": true,
+  "randomness": "no stochastic component; identical inputs give identical outputs",
+  "settings": {
+    "reference_root": "/sessions/focused-peaceful-johnson/mnt/Goup Project/A_Delivery/reference_v2",
+    "ms": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "methods": [
+      "TEMP_SciPy_Periodic_Spline",
+      "D_LIN_Periodic_Linear"
+    ],
+    "samples": [],
+    "q": 4096,
+    "R": 2048,
+    "save_predictions": true,
+    "limit_rows": 0,
+    "n_samples": 10
+  },
+  "dataset_summary": {
+    "reference_root": "/sessions/focused-peaceful-johnson/mnt/Goup Project/A_Delivery/reference_v2",
+    "n_manifest_rows": 10,
+    "n_samples_loaded": 10,
+    "n_samples_failed": 0,
+    "sample_ids": [
+      "tud_29000-sml",
+      "tud_29014-sml",
+      "tud_29036-sml",
+      "tud_29045-sml",
+      "tud_29060-sml",
+      "tud_29091-sml",
+      "tud_29092-sml",
+      "tud_car-pic1-sml",
+      "tud_car-pic101-sml",
+      "tud_car-pic109-sml"
+    ],
+    "densities": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "contour_points": {
+      "tud_29000-sml": 515,
+      "tud_29014-sml": 506,
+      "tud_29036-sml": 543,
+      "tud_29045-sml": 512,
+      "tud_29060-sml": 489,
+      "tud_29091-sml": 489,
+      "tud_29092-sml": 503,
+      "tud_car-pic1-sml": 475,
+      "tud_car-pic101-sml": 446,
+      "tud_car-pic109-sml": 445
+    },
+    "image_shapes": {
+      "tud_29000-sml": [
+        161,
+        241
+      ],
+      "tud_29014-sml": [
+        162,
+        243
+      ],
+      "tud_29036-sml": [
+        169,
+        253
+      ],
+      "tud_29045-sml": [
+        182,
+        273
+      ],
+      "tud_29060-sml": [
+        165,
+        248
+      ],
+      "tud_29091-sml": [
+        186,
+        279
+      ],
+      "tud_29092-sml": [
+        154,
+        231
+      ],
+      "tud_car-pic1-sml": [
+        181,
+        241
+      ],
+      "tud_car-pic101-sml": [
+        200,
+        267
+      ],
+      "tud_car-pic109-sml": [
+        186,
+        248
+      ]
+    },
+    "D": {
+      "tud_29000-sml": 233.52087701102872,
+      "tud_29014-sml": 229.92390045404153,
+      "tud_29036-sml": 237.69728648009425,
+      "tud_29045-sml": 235.0510582830888,
+      "tud_29060-sml": 231.4584195919431,
+      "tud_29091-sml": 231.38928237928394,
+      "tud_29092-sml": 232.42202993692314,
+      "tud_car-pic1-sml": 219.5358740616212,
+      "tud_car-pic101-sml": 210.440015206234,
+      "tud_car-pic109-sml": 196.51208614230322
+    }
+  }
+}

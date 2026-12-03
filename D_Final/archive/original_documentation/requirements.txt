@@ -1,0 +1,22 @@
+# Module D runtime + test dependencies.
+#
+# These EXACT versions are the record of the interpreter that produced every number in
+# results/ : Linux (Linux-6.8.0-138-generic x86_64), CPython 3.10.12, captured 2026-11-12.
+# They were not installed from this file on that machine (numpy/matplotlib/pandas/Pillow
+# were preinstalled in the image, scipy/shapely/pytest came from PyPI), so treat this as a
+# faithful record rather than a verified clean-room install recipe.
+#
+# Verify your own environment against the record:
+#     python experiments/report_environment.py            # what you have
+#     python experiments/report_environment.py --check    # diff vs environment.lock.json
+# On a different platform (e.g. Windows) that diff is expected to differ; re-run
+# `python -m pytest` and `python experiments/run_stability_check.py` there before quoting
+# results/ numbers, and re-record the environment if they pass.
+
+numpy==2.2.6
+scipy==1.15.3          # TEMP_SciPy_Periodic_Spline prototype + the paired statistical tests
+matplotlib==3.10.9     # figures
+pandas==2.3.3          # result tables
+Pillow==12.3.0         # mask/image I/O + scan-line polygon fill
+shapely==2.1.2         # self-intersection detection (pure-numpy fallback exists in curve_validation)
+pytest==9.2.0          # test suite only

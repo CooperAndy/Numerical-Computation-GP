@@ -1,0 +1,6 @@
+m,lu_elimination_arithmetic,pivot_comparisons,two_rhs_triangular_arithmetic,dense_matrix_entries
+16,2600,120,992,256
+32,21328,496,4032,1024
+64,172704,2016,16256,4096
+128,1389888,8128,65280,16384
+256,11152000,32640,261632,65536

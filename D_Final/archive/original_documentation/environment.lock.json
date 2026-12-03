@@ -1,0 +1,20 @@
+{
+  "python": "3.10.12",
+  "implementation": "CPython",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "system": {
+    "os": "Linux",
+    "release": "6.8.0-138-generic",
+    "machine": "x86_64"
+  },
+  "executable": "/usr/bin/python3",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3",
+    "Pillow": "12.3.0",
+    "shapely": "2.1.2",
+    "pytest": "9.2.0"
+  }
+}

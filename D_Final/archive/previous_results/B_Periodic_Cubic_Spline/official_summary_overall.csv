@@ -1,0 +1,2 @@
+method,n_settings,n_vehicles,n_densities,mean_distance_normalized,std_distance_normalized,mean_distance_px,mean_iou,std_iou,min_iou,max_iou,n_valid,n_valid_with_warnings,n_invalid,n_metrics_na,n_self_intersection,n_out_of_bounds,failure_rate
+B_Periodic_Cubic_Spline,100.0,20.0,5.0,0.0019553722512593626,0.0019282390071545044,0.4334289032443506,0.9805363123005109,0.019285628372440647,0.9138429884909663,0.997215821812596,95.0,5.0,0.0,0.0,2.0,3.0,0.0

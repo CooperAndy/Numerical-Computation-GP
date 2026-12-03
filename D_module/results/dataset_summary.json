@@ -1,0 +1,322 @@
+{
+  "reference_root": "/sessions/focused-peaceful-johnson/mnt/Goup Project/A_Delivery/reference_v2",
+  "n_samples_expected": 10,
+  "n_samples_loaded": 10,
+  "n_samples_load_failed": 0,
+  "load_failures": {},
+  "densities": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "counts": {
+    "PASS": 719,
+    "FAIL": 0,
+    "WARN": 1,
+    "SKIP": 0
+  },
+  "total_checks": 720,
+  "qa_passed": true,
+  "per_sample": {
+    "tud_29000-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_29014-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_29036-sml": {
+      "n_checks": 72,
+      "n_pass": 71,
+      "n_fail": 0,
+      "n_warn": 1,
+      "failed_checks": [],
+      "warned_checks": [
+        "contour_is_simple_closed_curve"
+      ]
+    },
+    "tud_29045-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_29060-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_29091-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_29092-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_car-pic1-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_car-pic101-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    },
+    "tud_car-pic109-sml": {
+      "n_checks": 72,
+      "n_pass": 72,
+      "n_fail": 0,
+      "n_warn": 0,
+      "failed_checks": [],
+      "warned_checks": []
+    }
+  },
+  "raster_vs_mask_ext": {
+    "tud_29000-sml": {
+      "iou": 1.0,
+      "mask_area": 9806,
+      "raster_area": 9806,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0279903553831637
+    },
+    "tud_29014-sml": {
+      "iou": 1.0,
+      "mask_area": 9123,
+      "raster_area": 9123,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0315468113975577
+    },
+    "tud_29036-sml": {
+      "iou": 1.0,
+      "mask_area": 8460,
+      "raster_area": 8460,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0342298288508558
+    },
+    "tud_29045-sml": {
+      "iou": 1.0,
+      "mask_area": 10544,
+      "raster_area": 10544,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.024684159378037
+    },
+    "tud_29060-sml": {
+      "iou": 1.0,
+      "mask_area": 9294,
+      "raster_area": 9294,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0283248506306706
+    },
+    "tud_29091-sml": {
+      "iou": 1.0,
+      "mask_area": 8860,
+      "raster_area": 8860,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0297536029753602
+    },
+    "tud_29092-sml": {
+      "iou": 1.0,
+      "mask_area": 10665,
+      "raster_area": 10665,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0250865051903115
+    },
+    "tud_car-pic1-sml": {
+      "iou": 1.0,
+      "mask_area": 10289,
+      "raster_area": 10289,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0246987351857384
+    },
+    "tud_car-pic101-sml": {
+      "iou": 1.0,
+      "mask_area": 9125,
+      "raster_area": 9125,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0264341957255343
+    },
+    "tud_car-pic109-sml": {
+      "iou": 1.0,
+      "mask_area": 9903,
+      "raster_area": 9903,
+      "area_ratio_raster_over_mask": 1.0,
+      "mismatch_pixels": 0,
+      "mismatch_fraction": 0.0,
+      "mismatch_near_boundary_fraction": NaN,
+      "raster_only_area": 0,
+      "mask_only_area": 0,
+      "fractional_fill_vs_centre_test": 1.0243069921390153
+    }
+  },
+  "sample_geometry": {
+    "tud_29000-sml": {
+      "n_contour_pts": 515,
+      "height": 161,
+      "width": 241,
+      "D": 233.52087701102872,
+      "mask_area_px": 9806,
+      "perimeter_px": 553.7645019878172
+    },
+    "tud_29014-sml": {
+      "n_contour_pts": 506,
+      "height": 162,
+      "width": 243,
+      "D": 229.92390045404153,
+      "mask_area_px": 9123,
+      "perimeter_px": 547.6639969244288
+    },
+    "tud_29036-sml": {
+      "n_contour_pts": 543,
+      "height": 169,
+      "width": 253,
+      "D": 237.69728648009425,
+      "mask_area_px": 8460,
+      "perimeter_px": 583.4213562373095
+    },
+    "tud_29045-sml": {
+      "n_contour_pts": 512,
+      "height": 182,
+      "width": 273,
+      "D": 235.0510582830888,
+      "mask_area_px": 10544,
+      "perimeter_px": 571.8893936688451
+    },
+    "tud_29060-sml": {
+      "n_contour_pts": 489,
+      "height": 165,
+      "width": 248,
+      "D": 231.4584195919431,
+      "mask_area_px": 9294,
+      "perimeter_px": 541.0193359837563
+    },
+    "tud_29091-sml": {
+      "n_contour_pts": 489,
+      "height": 186,
+      "width": 279,
+      "D": 231.38928237928394,
+      "mask_area_px": 8860,
+      "perimeter_px": 528.5929291125633
+    },
+    "tud_29092-sml": {
+      "n_contour_pts": 503,
+      "height": 154,
+      "width": 231,
+      "D": 232.42202993692314,
+      "mask_area_px": 10665,
+      "perimeter_px": 540.1076477383248
+    },
+    "tud_car-pic1-sml": {
+      "n_contour_pts": 475,
+      "height": 181,
+      "width": 241,
+      "D": 219.5358740616212,
+      "mask_area_px": 10289,
+      "perimeter_px": 507.13708498984766
+    },
+    "tud_car-pic101-sml": {
+      "n_contour_pts": 446,
+      "height": 200,
+      "width": 267,
+      "D": 210.440015206234,
+      "mask_area_px": 9125,
+      "perimeter_px": 486.00714267493646
+    },
+    "tud_car-pic109-sml": {
+      "n_contour_pts": 445,
+      "height": 186,
+      "width": 248,
+      "D": 196.51208614230322,
+      "mask_area_px": 9903,
+      "perimeter_px": 483.7645019878172
+    }
+  },
+  "visual_qa_figures": [
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29000-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29014-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29036-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29045-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29060-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29091-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_29092-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_car-pic1-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_car-pic101-sml_qa.png",
+    "/sessions/focused-peaceful-johnson/mnt/Goup Project/D_module/figures/qa/tud_car-pic109-sml_qa.png"
+  ]
+}

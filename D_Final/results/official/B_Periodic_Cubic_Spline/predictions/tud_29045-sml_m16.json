@@ -1,0 +1,73 @@
+{
+  "sample_id": "tud_29045-sml",
+  "vehicle_group_id": "29045",
+  "method": "periodic_cubic_spline",
+  "solver": "dense_palu_partial_pivot",
+  "m": 16,
+  "q": 4096,
+  "period": 1.0,
+  "query_grid": {
+    "start": 0.0,
+    "stop": 1.0,
+    "endpoint": false,
+    "formula": "t_j = j / q"
+  },
+  "curve_file": "tud_29045-sml_m16.npy",
+  "shape": [
+    4096,
+    2
+  ],
+  "dtype": "float64",
+  "coordinate_space": "original_image_pixels",
+  "coordinate_order": [
+    "x",
+    "y"
+  ],
+  "origin_and_axes": "top-left origin, x rightward, y downward",
+  "close_last_to_first": true,
+  "duplicate_endpoint": false,
+  "transform": {
+    "x_c": 118.5,
+    "y_c": 82.0,
+    "D": 235.0510582830888,
+    "width": 273,
+    "height": 182,
+    "bbox": [
+      6.0,
+      48.0,
+      231.0,
+      116.0
+    ],
+    "note": "normalize: (x - x_c)/D , (y - y_c)/D ; inverse: x*D + x_c"
+  },
+  "node_t_path_in_reference_v2": "nodes/29045-sml_nodes_t_m16.npy",
+  "node_xy_path_in_reference_v2": "nodes/29045-sml_nodes_xy_m16.npy",
+  "transform_path_in_reference_v2": "nodes/29045-sml_transform.json",
+  "source_image_path_in_a_delivery": "images/29045-sml.png",
+  "reference_contour_path_in_reference_v2": "contours/29045-sml_contour.npy",
+  "reference_mask_path_in_reference_v2": "masks_ext/29045-sml_mask_ext.png",
+  "validation": {
+    "pa_minus_lu_inf": 1.425093919054938e-17,
+    "pa_minus_lu_relative_inf": 3.800250450813168e-17,
+    "coefficient_residual_inf_xy": [
+      3.552713678800501e-15,
+      8.881784197001252e-16
+    ],
+    "backward_error_xy": [
+      7.744387873155936e-17,
+      4.307526999879458e-17
+    ],
+    "max_node_error_normalized": 0.0,
+    "all_joins_c0_c1_c2_max_component": [
+      2.7755575615628914e-17,
+      6.661338147750939e-16,
+      1.4210854715202004e-14
+    ],
+    "seam_c0_c1_c2_max_component": [
+      0.0,
+      1.1102230246251565e-16,
+      3.552713678800501e-15
+    ],
+    "status": "passed"
+  }
+}

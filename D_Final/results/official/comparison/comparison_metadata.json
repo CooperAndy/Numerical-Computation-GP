@@ -1,0 +1,39 @@
+{
+  "n_vehicles": 20,
+  "n_densities": 5,
+  "n_settings": 200,
+  "q": 4096,
+  "R": 2048,
+  "methods": [
+    "B_Periodic_Cubic_Spline",
+    "E_Periodic_Linear"
+  ],
+  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\data\\reference\\A_Delivery_updated\\reference_v2",
+  "environment": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "system": {
+      "os": "Windows",
+      "release": "10",
+      "machine": "AMD64"
+    },
+    "executable": "C:\\Users\\a1369\\Documents\\Codex\\2026-12-02\\e-university-uic-numerical-computation-goup\\work\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.7",
+      "pandas": "2.3.3",
+      "Pillow": "12.0.0",
+      "shapely": "2.1.2",
+      "pytest": "8.4.2"
+    }
+  },
+  "unit_of_analysis": "20 vehicles; repeated densities averaged per vehicle",
+  "n_na": 0,
+  "n_invalid": 0,
+  "raw_sha256": {
+    "B_Periodic_Cubic_Spline": "3517aab81d0f1c47cb4294f304f061c4b6be4955c36415745b8c415796664d04",
+    "E_Periodic_Linear": "e1934b5791934433486888584a990e65e53a25b1ff4c444ef176827eec5bcb5c"
+  }
+}

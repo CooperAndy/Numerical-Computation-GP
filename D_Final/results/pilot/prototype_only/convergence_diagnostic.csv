@@ -1,0 +1,183 @@
+target,kind,target_m,method,distance_normalized
+smooth: circle r=90,smooth,16,TEMP_SciPy_Periodic_Spline,1.2847869964373373e-05
+smooth: circle r=90,smooth,16,D_LIN_Periodic_Linear,0.0047970391164436
+smooth: circle r=90,smooth,32,TEMP_SciPy_Periodic_Spline,7.812534278778508e-07
+smooth: circle r=90,smooth,32,D_LIN_Periodic_Linear,0.0012031148884968934
+smooth: circle r=90,smooth,64,TEMP_SciPy_Periodic_Spline,4.8464345011451545e-08
+smooth: circle r=90,smooth,64,D_LIN_Periodic_Linear,0.0003008147726517655
+smooth: circle r=90,smooth,128,TEMP_SciPy_Periodic_Spline,3.017997413377275e-09
+smooth: circle r=90,smooth,128,D_LIN_Periodic_Linear,7.499932052515242e-05
+smooth: circle r=90,smooth,256,TEMP_SciPy_Periodic_Spline,1.8708274217823435e-10
+smooth: circle r=90,smooth,256,D_LIN_Periodic_Linear,1.8530265242321278e-05
+smooth: circle r=90,smooth,512,TEMP_SciPy_Periodic_Spline,1.5467368237683378e-11
+smooth: circle r=90,smooth,512,D_LIN_Periodic_Linear,4.412031790411244e-06
+smooth: circle r=90,smooth,1024,TEMP_SciPy_Periodic_Spline,1.1583929249982323e-11
+smooth: circle r=90,smooth,1024,D_LIN_Periodic_Linear,8.824100975018935e-07
+smooth: ellipse 120x60,smooth,16,TEMP_SciPy_Periodic_Spline,0.0003832992414538863
+smooth: ellipse 120x60,smooth,16,D_LIN_Periodic_Linear,0.004838556151114177
+smooth: ellipse 120x60,smooth,32,TEMP_SciPy_Periodic_Spline,2.0933513319021804e-05
+smooth: ellipse 120x60,smooth,32,D_LIN_Periodic_Linear,0.0012316848315997628
+smooth: ellipse 120x60,smooth,64,TEMP_SciPy_Periodic_Spline,6.222821038945041e-07
+smooth: ellipse 120x60,smooth,64,D_LIN_Periodic_Linear,0.0003090751228904028
+smooth: ellipse 120x60,smooth,128,TEMP_SciPy_Periodic_Spline,3.147141478183982e-08
+smooth: ellipse 120x60,smooth,128,D_LIN_Periodic_Linear,7.71296147410901e-05
+smooth: ellipse 120x60,smooth,256,TEMP_SciPy_Periodic_Spline,1.8739712174999135e-09
+smooth: ellipse 120x60,smooth,256,D_LIN_Periodic_Linear,1.9061139591319965e-05
+smooth: ellipse 120x60,smooth,512,TEMP_SciPy_Periodic_Spline,1.192115788387657e-10
+smooth: ellipse 120x60,smooth,512,D_LIN_Periodic_Linear,4.538854640962283e-06
+smooth: ellipse 120x60,smooth,1024,TEMP_SciPy_Periodic_Spline,1.9665260762320485e-11
+smooth: ellipse 120x60,smooth,1024,D_LIN_Periodic_Linear,9.079605743649683e-07
+staircase: synthetic disc,staircase,16,TEMP_SciPy_Periodic_Spline,0.0014114063035907379
+staircase: synthetic disc,staircase,16,D_LIN_Periodic_Linear,0.0058605213257403085
+staircase: synthetic disc,staircase,32,TEMP_SciPy_Periodic_Spline,0.0016559130095544748
+staircase: synthetic disc,staircase,32,D_LIN_Periodic_Linear,0.0019161065447598317
+staircase: synthetic disc,staircase,64,TEMP_SciPy_Periodic_Spline,0.0015750381003550396
+staircase: synthetic disc,staircase,64,D_LIN_Periodic_Linear,0.001416178463711208
+staircase: synthetic disc,staircase,128,TEMP_SciPy_Periodic_Spline,0.0015645707769809196
+staircase: synthetic disc,staircase,128,D_LIN_Periodic_Linear,0.001466212045905713
+staircase: synthetic disc,staircase,256,TEMP_SciPy_Periodic_Spline,0.001416166489220944
+staircase: synthetic disc,staircase,256,D_LIN_Periodic_Linear,0.0013618451360459152
+staircase: synthetic disc,staircase,512,TEMP_SciPy_Periodic_Spline,0.0012428468892543734
+staircase: synthetic disc,staircase,512,D_LIN_Periodic_Linear,0.0012509622905588424
+staircase: synthetic disc,staircase,1024,TEMP_SciPy_Periodic_Spline,0.0004784852341474395
+staircase: synthetic disc,staircase,1024,D_LIN_Periodic_Linear,0.0004773843963769726
+staircase: tud_29000-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.006082419258872424
+staircase: tud_29000-sml,staircase,16,D_LIN_Periodic_Linear,0.00792880664412107
+staircase: tud_29000-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.002772903454156382
+staircase: tud_29000-sml,staircase,32,D_LIN_Periodic_Linear,0.0037387965013593333
+staircase: tud_29000-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0010593856196541677
+staircase: tud_29000-sml,staircase,64,D_LIN_Periodic_Linear,0.0012226270505343174
+staircase: tud_29000-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0005595391963927376
+staircase: tud_29000-sml,staircase,128,D_LIN_Periodic_Linear,0.0005590541133613403
+staircase: tud_29000-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00025070697402114543
+staircase: tud_29000-sml,staircase,256,D_LIN_Periodic_Linear,0.00022282169544567747
+staircase: tud_29000-sml,staircase,512,TEMP_SciPy_Periodic_Spline,6.806577043763027e-05
+staircase: tud_29000-sml,staircase,512,D_LIN_Periodic_Linear,7.011494642825438e-05
+staircase: tud_29000-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,1.7905228858563603e-05
+staircase: tud_29000-sml,staircase,1024,D_LIN_Periodic_Linear,1.7978832511600608e-05
+staircase: tud_29014-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.004076599364711643
+staircase: tud_29014-sml,staircase,16,D_LIN_Periodic_Linear,0.005208176352819676
+staircase: tud_29014-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.002103279955690817
+staircase: tud_29014-sml,staircase,32,D_LIN_Periodic_Linear,0.0023878597129338955
+staircase: tud_29014-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0011014306516042357
+staircase: tud_29014-sml,staircase,64,D_LIN_Periodic_Linear,0.0011815784552034298
+staircase: tud_29014-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0005682255240872275
+staircase: tud_29014-sml,staircase,128,D_LIN_Periodic_Linear,0.0005750958558228689
+staircase: tud_29014-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00029840948107332047
+staircase: tud_29014-sml,staircase,256,D_LIN_Periodic_Linear,0.0002919041695223229
+staircase: tud_29014-sml,staircase,512,TEMP_SciPy_Periodic_Spline,7.575586525617608e-05
+staircase: tud_29014-sml,staircase,512,D_LIN_Periodic_Linear,8.716120515382446e-05
+staircase: tud_29014-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.2352645603618213e-05
+staircase: tud_29014-sml,staircase,1024,D_LIN_Periodic_Linear,2.4023457592355775e-05
+staircase: tud_29036-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.0042973810530181865
+staircase: tud_29036-sml,staircase,16,D_LIN_Periodic_Linear,0.0050242555241942115
+staircase: tud_29036-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.0026954248471808945
+staircase: tud_29036-sml,staircase,32,D_LIN_Periodic_Linear,0.003102723589553586
+staircase: tud_29036-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.001424687174712451
+staircase: tud_29036-sml,staircase,64,D_LIN_Periodic_Linear,0.0013176671299467964
+staircase: tud_29036-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0006471926300375478
+staircase: tud_29036-sml,staircase,128,D_LIN_Periodic_Linear,0.0006796798365148818
+staircase: tud_29036-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00034456656557879596
+staircase: tud_29036-sml,staircase,256,D_LIN_Periodic_Linear,0.00033363375386526655
+staircase: tud_29036-sml,staircase,512,TEMP_SciPy_Periodic_Spline,8.742440273901786e-05
+staircase: tud_29036-sml,staircase,512,D_LIN_Periodic_Linear,9.318159964639785e-05
+staircase: tud_29036-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.549947020311133e-05
+staircase: tud_29036-sml,staircase,1024,D_LIN_Periodic_Linear,2.550634746169931e-05
+staircase: tud_29045-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.007119147820632129
+staircase: tud_29045-sml,staircase,16,D_LIN_Periodic_Linear,0.007129144211588818
+staircase: tud_29045-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.0032806248075124994
+staircase: tud_29045-sml,staircase,32,D_LIN_Periodic_Linear,0.003787520364476277
+staircase: tud_29045-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0013533049859505751
+staircase: tud_29045-sml,staircase,64,D_LIN_Periodic_Linear,0.0015691059510143475
+staircase: tud_29045-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0007242718363866367
+staircase: tud_29045-sml,staircase,128,D_LIN_Periodic_Linear,0.0007373082701844998
+staircase: tud_29045-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00037782962632157814
+staircase: tud_29045-sml,staircase,256,D_LIN_Periodic_Linear,0.00035840971790931865
+staircase: tud_29045-sml,staircase,512,TEMP_SciPy_Periodic_Spline,0.00010471660475690584
+staircase: tud_29045-sml,staircase,512,D_LIN_Periodic_Linear,0.00010827209469894002
+staircase: tud_29045-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.7506440546089172e-05
+staircase: tud_29045-sml,staircase,1024,D_LIN_Periodic_Linear,2.8002130447411256e-05
+staircase: tud_29060-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.0038364204533183283
+staircase: tud_29060-sml,staircase,16,D_LIN_Periodic_Linear,0.004714213273165254
+staircase: tud_29060-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.002359404332370336
+staircase: tud_29060-sml,staircase,32,D_LIN_Periodic_Linear,0.002736345406121182
+staircase: tud_29060-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0015151485564253461
+staircase: tud_29060-sml,staircase,64,D_LIN_Periodic_Linear,0.001510668010941036
+staircase: tud_29060-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0007798036793549392
+staircase: tud_29060-sml,staircase,128,D_LIN_Periodic_Linear,0.0007595573227938576
+staircase: tud_29060-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.0004004144339183463
+staircase: tud_29060-sml,staircase,256,D_LIN_Periodic_Linear,0.000355119124875198
+staircase: tud_29060-sml,staircase,512,TEMP_SciPy_Periodic_Spline,0.00010144674627070387
+staircase: tud_29060-sml,staircase,512,D_LIN_Periodic_Linear,0.0001129653804041297
+staircase: tud_29060-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.8111968724185564e-05
+staircase: tud_29060-sml,staircase,1024,D_LIN_Periodic_Linear,2.9618512541766953e-05
+staircase: tud_29091-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.004062882010284435
+staircase: tud_29091-sml,staircase,16,D_LIN_Periodic_Linear,0.005048244169899642
+staircase: tud_29091-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.002296897804468554
+staircase: tud_29091-sml,staircase,32,D_LIN_Periodic_Linear,0.0019407200333737419
+staircase: tud_29091-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0012017626378852512
+staircase: tud_29091-sml,staircase,64,D_LIN_Periodic_Linear,0.0012307560455362015
+staircase: tud_29091-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0006556867754354851
+staircase: tud_29091-sml,staircase,128,D_LIN_Periodic_Linear,0.0006591364474452038
+staircase: tud_29091-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.0003041981046078831
+staircase: tud_29091-sml,staircase,256,D_LIN_Periodic_Linear,0.00029754756275378785
+staircase: tud_29091-sml,staircase,512,TEMP_SciPy_Periodic_Spline,7.63122062803501e-05
+staircase: tud_29091-sml,staircase,512,D_LIN_Periodic_Linear,8.774464619023722e-05
+staircase: tud_29091-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.3368432311784062e-05
+staircase: tud_29091-sml,staircase,1024,D_LIN_Periodic_Linear,2.2855763632818533e-05
+staircase: tud_29092-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.005525702770852066
+staircase: tud_29092-sml,staircase,16,D_LIN_Periodic_Linear,0.0054836214862191025
+staircase: tud_29092-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.002066187201768452
+staircase: tud_29092-sml,staircase,32,D_LIN_Periodic_Linear,0.0021138034317737834
+staircase: tud_29092-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0010265310890548128
+staircase: tud_29092-sml,staircase,64,D_LIN_Periodic_Linear,0.0010232468421626218
+staircase: tud_29092-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0005607053643503101
+staircase: tud_29092-sml,staircase,128,D_LIN_Periodic_Linear,0.0005352767921903762
+staircase: tud_29092-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00028506807803899137
+staircase: tud_29092-sml,staircase,256,D_LIN_Periodic_Linear,0.0002792757716030646
+staircase: tud_29092-sml,staircase,512,TEMP_SciPy_Periodic_Spline,7.289808091044191e-05
+staircase: tud_29092-sml,staircase,512,D_LIN_Periodic_Linear,8.453420829706281e-05
+staircase: tud_29092-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.2021280997720377e-05
+staircase: tud_29092-sml,staircase,1024,D_LIN_Periodic_Linear,2.255389694371205e-05
+staircase: tud_car-pic1-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.004845911595563757
+staircase: tud_car-pic1-sml,staircase,16,D_LIN_Periodic_Linear,0.0049519142720832535
+staircase: tud_car-pic1-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.0024342199779750703
+staircase: tud_car-pic1-sml,staircase,32,D_LIN_Periodic_Linear,0.0028203826946014243
+staircase: tud_car-pic1-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0010856816872818677
+staircase: tud_car-pic1-sml,staircase,64,D_LIN_Periodic_Linear,0.0011225061530409104
+staircase: tud_car-pic1-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0005609473748327393
+staircase: tud_car-pic1-sml,staircase,128,D_LIN_Periodic_Linear,0.0005750028356227145
+staircase: tud_car-pic1-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00025256843143270423
+staircase: tud_car-pic1-sml,staircase,256,D_LIN_Periodic_Linear,0.0002404217290146771
+staircase: tud_car-pic1-sml,staircase,512,TEMP_SciPy_Periodic_Spline,6.351401731565293e-05
+staircase: tud_car-pic1-sml,staircase,512,D_LIN_Periodic_Linear,7.336524044609735e-05
+staircase: tud_car-pic1-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,1.8195900441663382e-05
+staircase: tud_car-pic1-sml,staircase,1024,D_LIN_Periodic_Linear,1.8471090393539357e-05
+staircase: tud_car-pic101-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.004203806928158039
+staircase: tud_car-pic101-sml,staircase,16,D_LIN_Periodic_Linear,0.00551982964429174
+staircase: tud_car-pic101-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.0020171825687585417
+staircase: tud_car-pic101-sml,staircase,32,D_LIN_Periodic_Linear,0.0022092714906985543
+staircase: tud_car-pic101-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0010340559876818168
+staircase: tud_car-pic101-sml,staircase,64,D_LIN_Periodic_Linear,0.001059526430336486
+staircase: tud_car-pic101-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0006265662929637345
+staircase: tud_car-pic101-sml,staircase,128,D_LIN_Periodic_Linear,0.0006190627688693155
+staircase: tud_car-pic101-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00028280115908609803
+staircase: tud_car-pic101-sml,staircase,256,D_LIN_Periodic_Linear,0.0002675756239796583
+staircase: tud_car-pic101-sml,staircase,512,TEMP_SciPy_Periodic_Spline,6.459980395910035e-05
+staircase: tud_car-pic101-sml,staircase,512,D_LIN_Periodic_Linear,7.603495062198645e-05
+staircase: tud_car-pic101-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.0381468545004614e-05
+staircase: tud_car-pic101-sml,staircase,1024,D_LIN_Periodic_Linear,2.1151185486900936e-05
+staircase: tud_car-pic109-sml,staircase,16,TEMP_SciPy_Periodic_Spline,0.007107411114540549
+staircase: tud_car-pic109-sml,staircase,16,D_LIN_Periodic_Linear,0.0081137704106548
+staircase: tud_car-pic109-sml,staircase,32,TEMP_SciPy_Periodic_Spline,0.0021304588159414936
+staircase: tud_car-pic109-sml,staircase,32,D_LIN_Periodic_Linear,0.0025997814278622576
+staircase: tud_car-pic109-sml,staircase,64,TEMP_SciPy_Periodic_Spline,0.0012597016462755665
+staircase: tud_car-pic109-sml,staircase,64,D_LIN_Periodic_Linear,0.0013041918796639887
+staircase: tud_car-pic109-sml,staircase,128,TEMP_SciPy_Periodic_Spline,0.0007190917341506329
+staircase: tud_car-pic109-sml,staircase,128,D_LIN_Periodic_Linear,0.0006548031979827027
+staircase: tud_car-pic109-sml,staircase,256,TEMP_SciPy_Periodic_Spline,0.00030751268808990875
+staircase: tud_car-pic109-sml,staircase,256,D_LIN_Periodic_Linear,0.00028917763362425273
+staircase: tud_car-pic109-sml,staircase,512,TEMP_SciPy_Periodic_Spline,7.613455174048126e-05
+staircase: tud_car-pic109-sml,staircase,512,D_LIN_Periodic_Linear,8.877644133980993e-05
+staircase: tud_car-pic109-sml,staircase,1024,TEMP_SciPy_Periodic_Spline,2.2064994919261676e-05
+staircase: tud_car-pic109-sml,staircase,1024,D_LIN_Periodic_Linear,2.4527929094850945e-05

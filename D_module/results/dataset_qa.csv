@@ -1,0 +1,721 @@
+sample_id,check,status,detail
+tud_29000-sml,files_present,PASS,"contour=29000-sml_contour.npy, mask=29000-sml_mask_ext.png"
+tud_29000-sml,"contour_shape_(N,2)",PASS,"shape=(515, 2)"
+tud_29000-sml,contour_finite,PASS,non-finite=0
+tud_29000-sml,contour_closed,PASS,"first=[122.0, 44.0] last=[122.0, 44.0]"
+tud_29000-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29000-sml,contour_positive_area,PASS,|area|=9548.0px^2
+tud_29000-sml,contour_positive_perimeter,PASS,perimeter=553.76px
+tud_29000-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29000-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29000-sml,mask_dims_match_transform,PASS,"mask(HxW)=(161, 241), json=(161, 241)"
+tud_29000-sml,mask_nonempty,PASS,area=9806px
+tud_29000-sml,D_matches_bbox_diagonal,PASS,"D_json=233.520877011, hypot(bbox)=233.520877011"
+tud_29000-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(13.0, 44.0, 237.0, 110.0), json_bbox=(13.0, 44.0, 237.0, 110.0)"
+tud_29000-sml,centre_is_bbox_centre,PASS,"x_c=125.0, y_c=77.0"
+tud_29000-sml,manifest_D_rounded_consistent,PASS,manifest=233.521 json=233.520877011
+tud_29000-sml,D_positive_finite,PASS,D=233.52087701102872
+tud_29000-sml,nodes_exist_m16,PASS,"29000-sml_nodes_xy_m16.npy, 29000-sml_nodes_t_m16.npy"
+tud_29000-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29000-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29000-sml,nodes_finite_m16,PASS,
+tud_29000-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29000-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29000-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29000-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=2.51e-15px
+tud_29000-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.57e-12
+tud_29000-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29000-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[122.0, 44.0] last=[113.18870849879613, 66.0]"
+tud_29000-sml,nodes_exist_m32,PASS,"29000-sml_nodes_xy_m32.npy, 29000-sml_nodes_t_m32.npy"
+tud_29000-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29000-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29000-sml,nodes_finite_m32,PASS,
+tud_29000-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29000-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29000-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29000-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=1.42e-14px
+tud_29000-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.73e-12
+tud_29000-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29000-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[122.0, 44.0] last=[121.40815520492154, 57.40815520492153]"
+tud_29000-sml,nodes_exist_m64,PASS,"29000-sml_nodes_xy_m64.npy, 29000-sml_nodes_t_m64.npy"
+tud_29000-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29000-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29000-sml,nodes_finite_m64,PASS,
+tud_29000-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29000-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29000-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29000-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=1.42e-14px
+tud_29000-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.73e-12
+tud_29000-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29000-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[122.0, 44.0] last=[116.99999999999999, 50.58150253211262]"
+tud_29000-sml,nodes_exist_m128,PASS,"29000-sml_nodes_xy_m128.npy, 29000-sml_nodes_t_m128.npy"
+tud_29000-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29000-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29000-sml,nodes_finite_m128,PASS,
+tud_29000-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29000-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29000-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29000-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.01e-14px
+tud_29000-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.79e-12
+tud_29000-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29000-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[122.0, 44.0] last=[118.94085441702245, 47.05914558297755]"
+tud_29000-sml,nodes_exist_m256,PASS,"29000-sml_nodes_xy_m256.npy, 29000-sml_nodes_t_m256.npy"
+tud_29000-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29000-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29000-sml,nodes_finite_m256,PASS,
+tud_29000-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29000-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29000-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29000-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.01e-14px
+tud_29000-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.8e-12
+tud_29000-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29000-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[122.0, 44.0] last=[120.47042720851123, 45.52957279148877]"
+tud_29000-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=9806px mask=9806px raster_only=0 mask_only=0 near_boundary=nan
+tud_29014-sml,files_present,PASS,"contour=29014-sml_contour.npy, mask=29014-sml_mask_ext.png"
+tud_29014-sml,"contour_shape_(N,2)",PASS,"shape=(506, 2)"
+tud_29014-sml,contour_finite,PASS,non-finite=0
+tud_29014-sml,contour_closed,PASS,"first=[132.0, 89.0] last=[132.0, 89.0]"
+tud_29014-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29014-sml,contour_positive_area,PASS,|area|=8869.5px^2
+tud_29014-sml,contour_positive_perimeter,PASS,perimeter=547.66px
+tud_29014-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29014-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29014-sml,mask_dims_match_transform,PASS,"mask(HxW)=(162, 243), json=(162, 243)"
+tud_29014-sml,mask_nonempty,PASS,area=9123px
+tud_29014-sml,D_matches_bbox_diagonal,PASS,"D_json=229.923900454, hypot(bbox)=229.923900454"
+tud_29014-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(13.0, 89.0, 236.0, 145.0), json_bbox=(13.0, 89.0, 236.0, 145.0)"
+tud_29014-sml,centre_is_bbox_centre,PASS,"x_c=124.5, y_c=117.0"
+tud_29014-sml,manifest_D_rounded_consistent,PASS,manifest=229.924 json=229.923900454
+tud_29014-sml,D_positive_finite,PASS,D=229.92390045404153
+tud_29014-sml,nodes_exist_m16,PASS,"29014-sml_nodes_xy_m16.npy, 29014-sml_nodes_t_m16.npy"
+tud_29014-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29014-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29014-sml,nodes_finite_m16,PASS,
+tud_29014-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29014-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29014-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29014-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=2.01e-14px
+tud_29014-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.54e-12
+tud_29014-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29014-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[132.0, 89.0] last=[117.56999006487663, 103.0]"
+tud_29014-sml,nodes_exist_m32,PASS,"29014-sml_nodes_xy_m32.npy, 29014-sml_nodes_t_m32.npy"
+tud_29014-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29014-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29014-sml,nodes_finite_m32,PASS,
+tud_29014-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29014-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29014-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29014-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.01e-14px
+tud_29014-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.79e-12
+tud_29014-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29014-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[132.0, 89.0] last=[130.27335181442353, 99.27335181442353]"
+tud_29014-sml,nodes_exist_m64,PASS,"29014-sml_nodes_xy_m64.npy, 29014-sml_nodes_t_m64.npy"
+tud_29014-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29014-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29014-sml,nodes_finite_m64,PASS,
+tud_29014-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29014-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29014-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29014-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=3.01e-14px
+tud_29014-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.82e-12
+tud_29014-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29014-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[132.0, 89.0] last=[126.63667590721177, 93.63667590721177]"
+tud_29014-sml,nodes_exist_m128,PASS,"29014-sml_nodes_xy_m128.npy, 29014-sml_nodes_t_m128.npy"
+tud_29014-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29014-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29014-sml,nodes_finite_m128,PASS,
+tud_29014-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29014-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29014-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29014-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=3.01e-14px
+tud_29014-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.82e-12
+tud_29014-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29014-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[132.0, 89.0] last=[128.3887688274342, 90.6112311725658]"
+tud_29014-sml,nodes_exist_m256,PASS,"29014-sml_nodes_xy_m256.npy, 29014-sml_nodes_t_m256.npy"
+tud_29014-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29014-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29014-sml,nodes_finite_m256,PASS,
+tud_29014-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29014-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29014-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29014-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=3.01e-14px
+tud_29014-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.82e-12
+tud_29014-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29014-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[132.0, 89.0] last=[130.2749010741121, 90.0]"
+tud_29014-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=9123px mask=9123px raster_only=0 mask_only=0 near_boundary=nan
+tud_29036-sml,files_present,PASS,"contour=29036-sml_contour.npy, mask=29036-sml_mask_ext.png"
+tud_29036-sml,"contour_shape_(N,2)",PASS,"shape=(543, 2)"
+tud_29036-sml,contour_finite,PASS,non-finite=0
+tud_29036-sml,contour_closed,PASS,"first=[127.0, 92.0] last=[127.0, 92.0]"
+tud_29036-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29036-sml,contour_positive_area,PASS,|area|=8188.0px^2
+tud_29036-sml,contour_positive_perimeter,PASS,perimeter=583.42px
+tud_29036-sml,contour_is_simple_closed_curve,WARN,"crossings=0, tangencies=3, detector=shapely"
+tud_29036-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29036-sml,mask_dims_match_transform,PASS,"mask(HxW)=(169, 253), json=(169, 253)"
+tud_29036-sml,mask_nonempty,PASS,area=8460px
+tud_29036-sml,D_matches_bbox_diagonal,PASS,"D_json=237.697286480, hypot(bbox)=237.697286480"
+tud_29036-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(16.0, 92.0, 246.0, 152.0), json_bbox=(16.0, 92.0, 246.0, 152.0)"
+tud_29036-sml,centre_is_bbox_centre,PASS,"x_c=131.0, y_c=122.0"
+tud_29036-sml,manifest_D_rounded_consistent,PASS,manifest=237.697 json=237.697286480
+tud_29036-sml,D_positive_finite,PASS,D=237.69728648009425
+tud_29036-sml,nodes_exist_m16,PASS,"29036-sml_nodes_xy_m16.npy, 29036-sml_nodes_t_m16.npy"
+tud_29036-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29036-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29036-sml,nodes_finite_m16,PASS,
+tud_29036-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29036-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29036-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29036-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=2.01e-14px
+tud_29036-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.4e-12
+tud_29036-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29036-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[127.0, 92.0] last=[118.264087296262, 113.0]"
+tud_29036-sml,nodes_exist_m32,PASS,"29036-sml_nodes_xy_m32.npy, 29036-sml_nodes_t_m32.npy"
+tud_29036-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29036-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29036-sml,nodes_finite_m32,PASS,
+tud_29036-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29036-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29036-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29036-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.01e-14px
+tud_29036-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.71e-12
+tud_29036-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29036-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[127.0, 92.0] last=[126.0, 104.74663600843071]"
+tud_29036-sml,nodes_exist_m64,PASS,"29036-sml_nodes_xy_m64.npy, 29036-sml_nodes_t_m64.npy"
+tud_29036-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29036-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29036-sml,nodes_finite_m64,PASS,
+tud_29036-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29036-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29036-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29036-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.01e-14px
+tud_29036-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.71e-12
+tud_29036-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29036-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[127.0, 92.0] last=[122.20331552101365, 97.20331552101365]"
+tud_29036-sml,nodes_exist_m128,PASS,"29036-sml_nodes_xy_m128.npy, 29036-sml_nodes_t_m128.npy"
+tud_29036-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29036-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29036-sml,nodes_finite_m128,PASS,
+tud_29036-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29036-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29036-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29036-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=4.02e-14px
+tud_29036-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.71e-12
+tud_29036-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29036-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[127.0, 92.0] last=[124.89834223913965, 95.10165776086035]"
+tud_29036-sml,nodes_exist_m256,PASS,"29036-sml_nodes_xy_m256.npy, 29036-sml_nodes_t_m256.npy"
+tud_29036-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29036-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29036-sml,nodes_finite_m256,PASS,
+tud_29036-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29036-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29036-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29036-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=4.02e-14px
+tud_29036-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.71e-12
+tud_29036-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29036-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[127.0, 92.0] last=[126.09561772922652, 93.90438227077348]"
+tud_29036-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=8460px mask=8460px raster_only=0 mask_only=0 near_boundary=nan
+tud_29045-sml,files_present,PASS,"contour=29045-sml_contour.npy, mask=29045-sml_mask_ext.png"
+tud_29045-sml,"contour_shape_(N,2)",PASS,"shape=(512, 2)"
+tud_29045-sml,contour_finite,PASS,non-finite=0
+tud_29045-sml,contour_closed,PASS,"first=[90.0, 48.0] last=[90.0, 48.0]"
+tud_29045-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29045-sml,contour_positive_area,PASS,|area|=10287.5px^2
+tud_29045-sml,contour_positive_perimeter,PASS,perimeter=571.89px
+tud_29045-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29045-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29045-sml,mask_dims_match_transform,PASS,"mask(HxW)=(182, 273), json=(182, 273)"
+tud_29045-sml,mask_nonempty,PASS,area=10544px
+tud_29045-sml,D_matches_bbox_diagonal,PASS,"D_json=235.051058283, hypot(bbox)=235.051058283"
+tud_29045-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(6.0, 48.0, 231.0, 116.0), json_bbox=(6.0, 48.0, 231.0, 116.0)"
+tud_29045-sml,centre_is_bbox_centre,PASS,"x_c=118.5, y_c=82.0"
+tud_29045-sml,manifest_D_rounded_consistent,PASS,manifest=235.051 json=235.051058283
+tud_29045-sml,D_positive_finite,PASS,D=235.0510582830888
+tud_29045-sml,nodes_exist_m16,PASS,"29045-sml_nodes_xy_m16.npy, 29045-sml_nodes_t_m16.npy"
+tud_29045-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29045-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29045-sml,nodes_finite_m16,PASS,
+tud_29045-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29045-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29045-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29045-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=1e-14px
+tud_29045-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.73e-12
+tud_29045-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29045-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[90.0, 48.0] last=[58.28216991391062, 57.71783008608938]"
+tud_29045-sml,nodes_exist_m32,PASS,"29045-sml_nodes_xy_m32.npy, 29045-sml_nodes_t_m32.npy"
+tud_29045-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29045-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29045-sml,nodes_finite_m32,PASS,
+tud_29045-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29045-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29045-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29045-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=1e-14px
+tud_29045-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.73e-12
+tud_29045-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29045-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[90.0, 48.0] last=[73.78531069655563, 52.0]"
+tud_29045-sml,nodes_exist_m64,PASS,"29045-sml_nodes_xy_m64.npy, 29045-sml_nodes_t_m64.npy"
+tud_29045-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29045-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29045-sml,nodes_finite_m64,PASS,
+tud_29045-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29045-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29045-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29045-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.01e-14px
+tud_29045-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.73e-12
+tud_29045-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29045-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[90.0, 48.0] last=[81.89265534777782, 50.0]"
+tud_29045-sml,nodes_exist_m128,PASS,"29045-sml_nodes_xy_m128.npy, 29045-sml_nodes_t_m128.npy"
+tud_29045-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29045-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29045-sml,nodes_finite_m128,PASS,
+tud_29045-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29045-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29045-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29045-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.01e-14px
+tud_29045-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.73e-12
+tud_29045-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29045-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[90.0, 48.0] last=[86.36054123634786, 50.0]"
+tud_29045-sml,nodes_exist_m256,PASS,"29045-sml_nodes_xy_m256.npy, 29045-sml_nodes_t_m256.npy"
+tud_29045-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29045-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29045-sml,nodes_finite_m256,PASS,
+tud_29045-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29045-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29045-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29045-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=3.01e-14px
+tud_29045-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.73e-12
+tud_29045-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29045-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[90.0, 48.0] last=[88.18027061817388, 49.0]"
+tud_29045-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=10544px mask=10544px raster_only=0 mask_only=0 near_boundary=nan
+tud_29060-sml,files_present,PASS,"contour=29060-sml_contour.npy, mask=29060-sml_mask_ext.png"
+tud_29060-sml,"contour_shape_(N,2)",PASS,"shape=(489, 2)"
+tud_29060-sml,contour_finite,PASS,non-finite=0
+tud_29060-sml,contour_closed,PASS,"first=[144.0, 61.0] last=[144.0, 61.0]"
+tud_29060-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29060-sml,contour_positive_area,PASS,|area|=9049.0px^2
+tud_29060-sml,contour_positive_perimeter,PASS,perimeter=541.02px
+tud_29060-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29060-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29060-sml,mask_dims_match_transform,PASS,"mask(HxW)=(165, 248), json=(165, 248)"
+tud_29060-sml,mask_nonempty,PASS,area=9294px
+tud_29060-sml,D_matches_bbox_diagonal,PASS,"D_json=231.458419592, hypot(bbox)=231.458419592"
+tud_29060-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(24.0, 61.0, 247.0, 123.0), json_bbox=(24.0, 61.0, 247.0, 123.0)"
+tud_29060-sml,centre_is_bbox_centre,PASS,"x_c=135.5, y_c=92.0"
+tud_29060-sml,manifest_D_rounded_consistent,PASS,manifest=231.458 json=231.458419592
+tud_29060-sml,D_positive_finite,PASS,D=231.4584195919431
+tud_29060-sml,nodes_exist_m16,PASS,"29060-sml_nodes_xy_m16.npy, 29060-sml_nodes_t_m16.npy"
+tud_29060-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29060-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29060-sml,nodes_finite_m16,PASS,
+tud_29060-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29060-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29060-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29060-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=1e-14px
+tud_29060-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.83e-12
+tud_29060-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29060-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[144.0, 61.0] last=[117.98959235921464, 71.01040764078536]"
+tud_29060-sml,nodes_exist_m32,PASS,"29060-sml_nodes_xy_m32.npy, 29060-sml_nodes_t_m32.npy"
+tud_29060-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29060-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29060-sml,nodes_finite_m32,PASS,
+tud_29060-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29060-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29060-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29060-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.01e-14px
+tud_29060-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.83e-12
+tud_29060-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29060-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[144.0, 61.0] last=[131.40900974204106, 66.59099025795894]"
+tud_29060-sml,nodes_exist_m64,PASS,"29060-sml_nodes_xy_m64.npy, 29060-sml_nodes_t_m64.npy"
+tud_29060-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29060-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29060-sml,nodes_finite_m64,PASS,
+tud_29060-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29060-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29060-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29060-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.01e-14px
+tud_29060-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.83e-12
+tud_29060-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29060-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[144.0, 61.0] last=[136.7892135615839, 64.0]"
+tud_29060-sml,nodes_exist_m128,PASS,"29060-sml_nodes_xy_m128.npy, 29060-sml_nodes_t_m128.npy"
+tud_29060-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29060-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29060-sml,nodes_finite_m128,PASS,
+tud_29060-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29060-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29060-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29060-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.01e-14px
+tud_29060-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.84e-12
+tud_29060-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29060-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[144.0, 61.0] last=[140.42547573998507, 62.574524260014925]"
+tud_29060-sml,nodes_exist_m256,PASS,"29060-sml_nodes_xy_m256.npy, 29060-sml_nodes_t_m256.npy"
+tud_29060-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29060-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29060-sml,nodes_finite_m256,PASS,
+tud_29060-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29060-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29060-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29060-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.01e-14px
+tud_29060-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.84e-12
+tud_29060-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29060-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[144.0, 61.0] last=[142.3008567808857, 62.0]"
+tud_29060-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=9294px mask=9294px raster_only=0 mask_only=0 near_boundary=nan
+tud_29091-sml,files_present,PASS,"contour=29091-sml_contour.npy, mask=29091-sml_mask_ext.png"
+tud_29091-sml,"contour_shape_(N,2)",PASS,"shape=(489, 2)"
+tud_29091-sml,contour_finite,PASS,non-finite=0
+tud_29091-sml,contour_closed,PASS,"first=[115.0, 93.0] last=[115.0, 93.0]"
+tud_29091-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29091-sml,contour_positive_area,PASS,|area|=8615.0px^2
+tud_29091-sml,contour_positive_perimeter,PASS,perimeter=528.59px
+tud_29091-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29091-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29091-sml,mask_dims_match_transform,PASS,"mask(HxW)=(186, 279), json=(186, 279)"
+tud_29091-sml,mask_nonempty,PASS,area=8860px
+tud_29091-sml,D_matches_bbox_diagonal,PASS,"D_json=231.389282379, hypot(bbox)=231.389282379"
+tud_29091-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(8.0, 93.0, 233.0, 147.0), json_bbox=(8.0, 93.0, 233.0, 147.0)"
+tud_29091-sml,centre_is_bbox_centre,PASS,"x_c=120.5, y_c=120.0"
+tud_29091-sml,manifest_D_rounded_consistent,PASS,manifest=231.389 json=231.389282379
+tud_29091-sml,D_positive_finite,PASS,D=231.38928237928394
+tud_29091-sml,nodes_exist_m16,PASS,"29091-sml_nodes_xy_m16.npy, 29091-sml_nodes_t_m16.npy"
+tud_29091-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29091-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29091-sml,nodes_finite_m16,PASS,
+tud_29091-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29091-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29091-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29091-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=0px
+tud_29091-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.7e-12
+tud_29091-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29091-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[115.0, 93.0] last=[86.66008748828256, 104.33991251171744]"
+tud_29091-sml,nodes_exist_m32,PASS,"29091-sml_nodes_xy_m32.npy, 29091-sml_nodes_t_m32.npy"
+tud_29091-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29091-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29091-sml,nodes_finite_m32,PASS,
+tud_29091-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29091-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29091-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29091-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.01e-14px
+tud_29091-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.83e-12
+tud_29091-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29091-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[115.0, 93.0] last=[100.96675233850424, 99.0]"
+tud_29091-sml,nodes_exist_m64,PASS,"29091-sml_nodes_xy_m64.npy, 29091-sml_nodes_t_m64.npy"
+tud_29091-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29091-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29091-sml,nodes_finite_m64,PASS,
+tud_29091-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29091-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29091-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29091-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.84e-14px
+tud_29091-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.87e-12
+tud_29091-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29091-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[115.0, 93.0] last=[107.98824517619188, 96.01175482380813]"
+tud_29091-sml,nodes_exist_m128,PASS,"29091-sml_nodes_xy_m128.npy, 29091-sml_nodes_t_m128.npy"
+tud_29091-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29091-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29091-sml,nodes_finite_m128,PASS,
+tud_29091-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29091-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29091-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29091-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.84e-14px
+tud_29091-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.87e-12
+tud_29091-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29091-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[115.0, 93.0] last=[111.49412258809595, 94.50587741190407]"
+tud_29091-sml,nodes_exist_m256,PASS,"29091-sml_nodes_xy_m256.npy, 29091-sml_nodes_t_m256.npy"
+tud_29091-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29091-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29091-sml,nodes_finite_m256,PASS,
+tud_29091-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29091-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29091-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29091-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.84e-14px
+tud_29091-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.87e-12
+tud_29091-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29091-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[115.0, 93.0] last=[113.34939743267779, 94.0]"
+tud_29091-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=8860px mask=8860px raster_only=0 mask_only=0 near_boundary=nan
+tud_29092-sml,files_present,PASS,"contour=29092-sml_contour.npy, mask=29092-sml_mask_ext.png"
+tud_29092-sml,"contour_shape_(N,2)",PASS,"shape=(503, 2)"
+tud_29092-sml,contour_finite,PASS,non-finite=0
+tud_29092-sml,contour_closed,PASS,"first=[78.0, 53.0] last=[78.0, 53.0]"
+tud_29092-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_29092-sml,contour_positive_area,PASS,|area|=10413.0px^2
+tud_29092-sml,contour_positive_perimeter,PASS,perimeter=540.11px
+tud_29092-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_29092-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_29092-sml,mask_dims_match_transform,PASS,"mask(HxW)=(154, 231), json=(154, 231)"
+tud_29092-sml,mask_nonempty,PASS,area=10665px
+tud_29092-sml,D_matches_bbox_diagonal,PASS,"D_json=232.422029937, hypot(bbox)=232.422029937"
+tud_29092-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(6.0, 53.0, 230.0, 115.0), json_bbox=(6.0, 53.0, 230.0, 115.0)"
+tud_29092-sml,centre_is_bbox_centre,PASS,"x_c=118.0, y_c=84.0"
+tud_29092-sml,manifest_D_rounded_consistent,PASS,manifest=232.422 json=232.422029937
+tud_29092-sml,D_positive_finite,PASS,D=232.42202993692314
+tud_29092-sml,nodes_exist_m16,PASS,"29092-sml_nodes_xy_m16.npy, 29092-sml_nodes_t_m16.npy"
+tud_29092-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_29092-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_29092-sml,nodes_finite_m16,PASS,
+tud_29092-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_29092-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_29092-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_29092-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=1.42e-14px
+tud_29092-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.4e-12
+tud_29092-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_29092-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[78.0, 53.0] last=[47.142766952823614, 59.99999999999999]"
+tud_29092-sml,nodes_exist_m32,PASS,"29092-sml_nodes_xy_m32.npy, 29092-sml_nodes_t_m32.npy"
+tud_29092-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_29092-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_29092-sml,nodes_finite_m32,PASS,
+tud_29092-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_29092-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_29092-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_29092-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=1.42e-14px
+tud_29092-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.63e-12
+tud_29092-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_29092-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[78.0, 53.0] last=[62.77849025689129, 57.0]"
+tud_29092-sml,nodes_exist_m64,PASS,"29092-sml_nodes_xy_m64.npy, 29092-sml_nodes_t_m64.npy"
+tud_29092-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_29092-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_29092-sml,nodes_finite_m64,PASS,
+tud_29092-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_29092-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_29092-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_29092-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=1.42e-14px
+tud_29092-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.84e-12
+tud_29092-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_29092-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[78.0, 53.0] last=[70.38924512844564, 55.0]"
+tud_29092-sml,nodes_exist_m128,PASS,"29092-sml_nodes_xy_m128.npy, 29092-sml_nodes_t_m128.npy"
+tud_29092-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_29092-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_29092-sml,nodes_finite_m128,PASS,
+tud_29092-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_29092-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_29092-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_29092-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.01e-14px
+tud_29092-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.84e-12
+tud_29092-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_29092-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[78.0, 53.0] last=[74.19462256422277, 54.0]"
+tud_29092-sml,nodes_exist_m256,PASS,"29092-sml_nodes_xy_m256.npy, 29092-sml_nodes_t_m256.npy"
+tud_29092-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_29092-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_29092-sml,nodes_finite_m256,PASS,
+tud_29092-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_29092-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_29092-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_29092-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.84e-14px
+tud_29092-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.84e-12
+tud_29092-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_29092-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[78.0, 53.0] last=[76.30441806309082, 54.0]"
+tud_29092-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=10665px mask=10665px raster_only=0 mask_only=0 near_boundary=nan
+tud_car-pic1-sml,files_present,PASS,"contour=car-pic1-sml_contour.npy, mask=car-pic1-sml_mask_ext.png"
+tud_car-pic1-sml,"contour_shape_(N,2)",PASS,"shape=(475, 2)"
+tud_car-pic1-sml,contour_finite,PASS,non-finite=0
+tud_car-pic1-sml,contour_closed,PASS,"first=[64.0, 68.0] last=[64.0, 68.0]"
+tud_car-pic1-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_car-pic1-sml,contour_positive_area,PASS,|area|=10051.0px^2
+tud_car-pic1-sml,contour_positive_perimeter,PASS,perimeter=507.14px
+tud_car-pic1-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_car-pic1-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_car-pic1-sml,mask_dims_match_transform,PASS,"mask(HxW)=(181, 241), json=(181, 241)"
+tud_car-pic1-sml,mask_nonempty,PASS,area=10289px
+tud_car-pic1-sml,D_matches_bbox_diagonal,PASS,"D_json=219.535874062, hypot(bbox)=219.535874062"
+tud_car-pic1-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(17.0, 68.0, 227.0, 132.0), json_bbox=(17.0, 68.0, 227.0, 132.0)"
+tud_car-pic1-sml,centre_is_bbox_centre,PASS,"x_c=122.0, y_c=100.0"
+tud_car-pic1-sml,manifest_D_rounded_consistent,PASS,manifest=219.536 json=219.535874062
+tud_car-pic1-sml,D_positive_finite,PASS,D=219.5358740616212
+tud_car-pic1-sml,nodes_exist_m16,PASS,"car-pic1-sml_nodes_xy_m16.npy, car-pic1-sml_nodes_t_m16.npy"
+tud_car-pic1-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_car-pic1-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_car-pic1-sml,nodes_finite_m16,PASS,
+tud_car-pic1-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_car-pic1-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_car-pic1-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_car-pic1-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic1-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.94e-12
+tud_car-pic1-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic1-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[64.0, 68.0] last=[35.26516504275745, 73.73483495724254]"
+tud_car-pic1-sml,nodes_exist_m32,PASS,"car-pic1-sml_nodes_xy_m32.npy, car-pic1-sml_nodes_t_m32.npy"
+tud_car-pic1-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_car-pic1-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_car-pic1-sml,nodes_finite_m32,PASS,
+tud_car-pic1-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_car-pic1-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_car-pic1-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_car-pic1-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic1-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.94e-12
+tud_car-pic1-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic1-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[64.0, 68.0] last=[48.69324269276209, 69.3067573072379]"
+tud_car-pic1-sml,nodes_exist_m64,PASS,"car-pic1-sml_nodes_xy_m64.npy, car-pic1-sml_nodes_t_m64.npy"
+tud_car-pic1-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_car-pic1-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_car-pic1-sml,nodes_finite_m64,PASS,
+tud_car-pic1-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_car-pic1-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_car-pic1-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_car-pic1-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic1-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=1.94e-12
+tud_car-pic1-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic1-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[64.0, 68.0] last=[56.49019660891653, 69.0]"
+tud_car-pic1-sml,nodes_exist_m128,PASS,"car-pic1-sml_nodes_xy_m128.npy, car-pic1-sml_nodes_t_m128.npy"
+tud_car-pic1-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_car-pic1-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_car-pic1-sml,nodes_finite_m128,PASS,
+tud_car-pic1-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_car-pic1-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_car-pic1-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_car-pic1-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic1-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=1.94e-12
+tud_car-pic1-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic1-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[64.0, 68.0] last=[60.45220508543774, 69.0]"
+tud_car-pic1-sml,nodes_exist_m256,PASS,"car-pic1-sml_nodes_xy_m256.npy, car-pic1-sml_nodes_t_m256.npy"
+tud_car-pic1-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_car-pic1-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_car-pic1-sml,nodes_finite_m256,PASS,
+tud_car-pic1-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_car-pic1-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_car-pic1-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_car-pic1-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic1-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=1.97e-12
+tud_car-pic1-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic1-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[64.0, 68.0] last=[62.433209323698286, 69.0]"
+tud_car-pic1-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=10289px mask=10289px raster_only=0 mask_only=0 near_boundary=nan
+tud_car-pic101-sml,files_present,PASS,"contour=car-pic101-sml_contour.npy, mask=car-pic101-sml_mask_ext.png"
+tud_car-pic101-sml,"contour_shape_(N,2)",PASS,"shape=(446, 2)"
+tud_car-pic101-sml,contour_finite,PASS,non-finite=0
+tud_car-pic101-sml,contour_closed,PASS,"first=[101.0, 82.0] last=[101.0, 82.0]"
+tud_car-pic101-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_car-pic101-sml,contour_positive_area,PASS,|area|=8901.5px^2
+tud_car-pic101-sml,contour_positive_perimeter,PASS,perimeter=486.01px
+tud_car-pic101-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_car-pic101-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_car-pic101-sml,mask_dims_match_transform,PASS,"mask(HxW)=(200, 267), json=(200, 267)"
+tud_car-pic101-sml,mask_nonempty,PASS,area=9125px
+tud_car-pic101-sml,D_matches_bbox_diagonal,PASS,"D_json=210.440015206, hypot(bbox)=210.440015206"
+tud_car-pic101-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(37.0, 82.0, 239.0, 141.0), json_bbox=(37.0, 82.0, 239.0, 141.0)"
+tud_car-pic101-sml,centre_is_bbox_centre,PASS,"x_c=138.0, y_c=111.5"
+tud_car-pic101-sml,manifest_D_rounded_consistent,PASS,manifest=210.44 json=210.440015206
+tud_car-pic101-sml,D_positive_finite,PASS,D=210.440015206234
+tud_car-pic101-sml,nodes_exist_m16,PASS,"car-pic101-sml_nodes_xy_m16.npy, car-pic101-sml_nodes_t_m16.npy"
+tud_car-pic101-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_car-pic101-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_car-pic101-sml,nodes_finite_m16,PASS,
+tud_car-pic101-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_car-pic101-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_car-pic101-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_car-pic101-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=0px
+tud_car-pic101-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=1.92e-12
+tud_car-pic101-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic101-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[101.0, 82.0] last=[75.12791757454872, 92.87208242545128]"
+tud_car-pic101-sml,nodes_exist_m32,PASS,"car-pic101-sml_nodes_xy_m32.npy, car-pic101-sml_nodes_t_m32.npy"
+tud_car-pic101-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_car-pic101-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_car-pic101-sml,nodes_finite_m32,PASS,
+tud_car-pic101-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_car-pic101-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_car-pic101-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_car-pic101-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic101-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=1.94e-12
+tud_car-pic101-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic101-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[101.0, 82.0] last=[87.62461895865775, 86.37538104134225]"
+tud_car-pic101-sml,nodes_exist_m64,PASS,"car-pic101-sml_nodes_xy_m64.npy, car-pic101-sml_nodes_t_m64.npy"
+tud_car-pic101-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_car-pic101-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_car-pic101-sml,nodes_finite_m64,PASS,
+tud_car-pic101-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_car-pic101-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_car-pic101-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_car-pic101-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic101-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=2.05e-12
+tud_car-pic101-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic101-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[101.0, 82.0] last=[94.16586287002568, 83.83413712997432]"
+tud_car-pic101-sml,nodes_exist_m128,PASS,"car-pic101-sml_nodes_xy_m128.npy, car-pic101-sml_nodes_t_m128.npy"
+tud_car-pic101-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_car-pic101-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_car-pic101-sml,nodes_finite_m128,PASS,
+tud_car-pic101-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_car-pic101-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_car-pic101-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_car-pic101-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic101-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=2.05e-12
+tud_car-pic101-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic101-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[101.0, 82.0] last=[97.61728275960789, 83.0]"
+tud_car-pic101-sml,nodes_exist_m256,PASS,"car-pic101-sml_nodes_xy_m256.npy, car-pic101-sml_nodes_t_m256.npy"
+tud_car-pic101-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_car-pic101-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_car-pic101-sml,nodes_finite_m256,PASS,
+tud_car-pic101-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_car-pic101-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_car-pic101-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_car-pic101-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic101-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=2.05e-12
+tud_car-pic101-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic101-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[101.0, 82.0] last=[99.5157481607834, 83.0]"
+tud_car-pic101-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=9125px mask=9125px raster_only=0 mask_only=0 near_boundary=nan
+tud_car-pic109-sml,files_present,PASS,"contour=car-pic109-sml_contour.npy, mask=car-pic109-sml_mask_ext.png"
+tud_car-pic109-sml,"contour_shape_(N,2)",PASS,"shape=(445, 2)"
+tud_car-pic109-sml,contour_finite,PASS,non-finite=0
+tud_car-pic109-sml,contour_closed,PASS,"first=[73.0, 68.0] last=[73.0, 68.0]"
+tud_car-pic109-sml,contour_no_duplicate_consecutive,PASS,repeats=0
+tud_car-pic109-sml,contour_positive_area,PASS,|area|=9680.0px^2
+tud_car-pic109-sml,contour_positive_perimeter,PASS,perimeter=483.76px
+tud_car-pic109-sml,contour_is_simple_closed_curve,PASS,"crossings=0, tangencies=0, detector=shapely"
+tud_car-pic109-sml,mask_binary_values,PASS,"unique=[0, 255]"
+tud_car-pic109-sml,mask_dims_match_transform,PASS,"mask(HxW)=(186, 248), json=(186, 248)"
+tud_car-pic109-sml,mask_nonempty,PASS,area=9903px
+tud_car-pic109-sml,D_matches_bbox_diagonal,PASS,"D_json=196.512086142, hypot(bbox)=196.512086142"
+tud_car-pic109-sml,bbox_matches_contour_extent,PASS,"contour_bbox=(37.0, 68.0, 221.0, 137.0), json_bbox=(37.0, 68.0, 221.0, 137.0)"
+tud_car-pic109-sml,centre_is_bbox_centre,PASS,"x_c=129.0, y_c=102.5"
+tud_car-pic109-sml,manifest_D_rounded_consistent,PASS,manifest=196.512 json=196.512086142
+tud_car-pic109-sml,D_positive_finite,PASS,D=196.51208614230322
+tud_car-pic109-sml,nodes_exist_m16,PASS,"car-pic109-sml_nodes_xy_m16.npy, car-pic109-sml_nodes_t_m16.npy"
+tud_car-pic109-sml,nodes_xy_shape_m16,PASS,"shape=(16, 2)"
+tud_car-pic109-sml,nodes_t_shape_m16,PASS,"shape=(16,)"
+tud_car-pic109-sml,nodes_finite_m16,PASS,
+tud_car-pic109-sml,nodes_t_strictly_increasing_m16,PASS,min dt=0.0625
+tud_car-pic109-sml,nodes_t_starts_at_zero_m16,PASS,t0=0
+tud_car-pic109-sml,nodes_t_in_unit_half_open_m16,PASS,"[0.0000, 0.9375]"
+tud_car-pic109-sml,nodes_on_contour_m16,PASS,max_dist_to_contour=1e-14px
+tud_car-pic109-sml,nodes_t_matches_arclength_m16,PASS,max|t - s/L|=2.05e-12
+tud_car-pic109-sml,nodes_t0_matches_contour_start_m16,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic109-sml,nodes_no_duplicate_endpoint_m16,PASS,"first=[73.0, 68.0] last=[50.10570888335647, 80.89429111664353]"
+tud_car-pic109-sml,nodes_exist_m32,PASS,"car-pic109-sml_nodes_xy_m32.npy, car-pic109-sml_nodes_t_m32.npy"
+tud_car-pic109-sml,nodes_xy_shape_m32,PASS,"shape=(32, 2)"
+tud_car-pic109-sml,nodes_t_shape_m32,PASS,"shape=(32,)"
+tud_car-pic109-sml,nodes_finite_m32,PASS,
+tud_car-pic109-sml,nodes_t_strictly_increasing_m32,PASS,min dt=0.03125
+tud_car-pic109-sml,nodes_t_starts_at_zero_m32,PASS,t0=0
+tud_car-pic109-sml,nodes_t_in_unit_half_open_m32,PASS,"[0.0000, 0.9688]"
+tud_car-pic109-sml,nodes_on_contour_m32,PASS,max_dist_to_contour=1e-14px
+tud_car-pic109-sml,nodes_t_matches_arclength_m32,PASS,max|t - s/L|=2.05e-12
+tud_car-pic109-sml,nodes_t0_matches_contour_start_m32,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic109-sml,nodes_no_duplicate_endpoint_m32,PASS,"first=[73.0, 68.0] last=[60.78185424871057, 75.0]"
+tud_car-pic109-sml,nodes_exist_m64,PASS,"car-pic109-sml_nodes_xy_m64.npy, car-pic109-sml_nodes_t_m64.npy"
+tud_car-pic109-sml,nodes_xy_shape_m64,PASS,"shape=(64, 2)"
+tud_car-pic109-sml,nodes_t_shape_m64,PASS,"shape=(64,)"
+tud_car-pic109-sml,nodes_finite_m64,PASS,
+tud_car-pic109-sml,nodes_t_strictly_increasing_m64,PASS,min dt=0.015625
+tud_car-pic109-sml,nodes_t_starts_at_zero_m64,PASS,t0=0
+tud_car-pic109-sml,nodes_t_in_unit_half_open_m64,PASS,"[0.0000, 0.9844]"
+tud_car-pic109-sml,nodes_on_contour_m64,PASS,max_dist_to_contour=2.01e-14px
+tud_car-pic109-sml,nodes_t_matches_arclength_m64,PASS,max|t - s/L|=2.05e-12
+tud_car-pic109-sml,nodes_t0_matches_contour_start_m64,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic109-sml,nodes_no_duplicate_endpoint_m64,PASS,"first=[73.0, 68.0] last=[67.06932043962225, 71.93067956037775]"
+tud_car-pic109-sml,nodes_exist_m128,PASS,"car-pic109-sml_nodes_xy_m128.npy, car-pic109-sml_nodes_t_m128.npy"
+tud_car-pic109-sml,nodes_xy_shape_m128,PASS,"shape=(128, 2)"
+tud_car-pic109-sml,nodes_t_shape_m128,PASS,"shape=(128,)"
+tud_car-pic109-sml,nodes_finite_m128,PASS,
+tud_car-pic109-sml,nodes_t_strictly_increasing_m128,PASS,min dt=0.0078125
+tud_car-pic109-sml,nodes_t_starts_at_zero_m128,PASS,t0=0
+tud_car-pic109-sml,nodes_t_in_unit_half_open_m128,PASS,"[0.0000, 0.9922]"
+tud_car-pic109-sml,nodes_on_contour_m128,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic109-sml,nodes_t_matches_arclength_m128,PASS,max|t - s/L|=2.05e-12
+tud_car-pic109-sml,nodes_t0_matches_contour_start_m128,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic109-sml,nodes_no_duplicate_endpoint_m128,PASS,"first=[73.0, 68.0] last=[70.32755343841748, 70.67244656158253]"
+tud_car-pic109-sml,nodes_exist_m256,PASS,"car-pic109-sml_nodes_xy_m256.npy, car-pic109-sml_nodes_t_m256.npy"
+tud_car-pic109-sml,nodes_xy_shape_m256,PASS,"shape=(256, 2)"
+tud_car-pic109-sml,nodes_t_shape_m256,PASS,"shape=(256,)"
+tud_car-pic109-sml,nodes_finite_m256,PASS,
+tud_car-pic109-sml,nodes_t_strictly_increasing_m256,PASS,min dt=0.00390625
+tud_car-pic109-sml,nodes_t_starts_at_zero_m256,PASS,t0=0
+tud_car-pic109-sml,nodes_t_in_unit_half_open_m256,PASS,"[0.0000, 0.9961]"
+tud_car-pic109-sml,nodes_on_contour_m256,PASS,max_dist_to_contour=2.84e-14px
+tud_car-pic109-sml,nodes_t_matches_arclength_m256,PASS,max|t - s/L|=2.05e-12
+tud_car-pic109-sml,nodes_t0_matches_contour_start_m256,PASS,|xy_t0 - contour[0]|=0px
+tud_car-pic109-sml,nodes_no_duplicate_endpoint_m256,PASS,"first=[73.0, 68.0] last=[71.6637767188552, 69.3362232811448]"
+tud_car-pic109-sml,rasterize_contour_vs_mask_ext,PASS,IoU=1.000000 raster=9903px mask=9903px raster_only=0 mask_only=0 near_boundary=nan

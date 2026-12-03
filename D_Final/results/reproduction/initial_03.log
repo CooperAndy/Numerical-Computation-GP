@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\experiments\run_official_evaluation.py", line 434, in <module>
+    raise SystemExit(evaluate_main())
+                     ^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\experiments\final_workflow.py", line 52, in evaluate_main
+    before=file_hashes(source); records=load_records(args.method_id,source,ds)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\experiments\final_workflow.py", line 39, in load_records
+    records=[r for r,rep in B.iter_records(source,dataset=ds)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\experiments\final_workflow.py", line 39, in <listcomp>
+    records=[r for r,rep in B.iter_records(source,dataset=ds)]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\src\adapters\b_adapter.py", line 541, in iter_records
+    entries, _info = discover(src, curves_subdir)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\src\adapters\b_adapter.py", line 338, in discover
+    prefix, sub, members = _curve_members(names, curves_subdir, source.kind)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\university\uic\Numerical Computation\Goup Project\D_Final\src\adapters\b_adapter.py", line 280, in _curve_members
+    raise DeliveryError(
+adapters.b_adapter.DeliveryError: no curve folder ('outputs/curves/curves' or a folder pairing .npy with .json) inside the directory. Expected B's layout: <root>/outputs/curves/<sample_id>_m<m>.npy + .json

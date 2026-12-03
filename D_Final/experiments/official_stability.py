@@ -1,0 +1,32 @@
+"""Official delivered-curve metric stability: hold q=4096 fixed and double R."""
+import argparse,time
+import pandas as pd
+from _bootstrap import ROOT
+from final_workflow import METHODS,load_records,dump
+from data_loader import Dataset
+
+def stability_main(argv=None):
+    ap=argparse.ArgumentParser();ap.add_argument('--reference-root');args=ap.parse_args(argv)
+    ds=Dataset(args.reference_root);rows=[];t=time.perf_counter()
+    for method in METHODS:
+        baseline=pd.read_csv(ROOT/'results/official'/method/'official_raw.csv',keep_default_na=False,na_values=['']).set_index(['sample_id','m'])
+        records=load_records(method,ROOT/'results/official'/method/'predictions',ds)
+        for i,r in enumerate(records):
+            b=baseline.loc[(r.sample_id,r.m)];v=r.evaluate(ds,R=4096)
+            if pd.isna(b.distance_normalized) or v['distance_normalized'] is None:
+                rows.append(dict(sample_id=r.sample_id,method=method,m=r.m,tested=False,passed=False,reason='NA geometry'))
+                continue
+            delta=abs(v['distance_normalized']-b.distance_normalized);di=abs(v['iou']-b.iou);tol=max(1e-4,.02*abs(b.distance_normalized))
+            rows.append(dict(sample_id=r.sample_id,method=method,m=r.m,q=4096,baseline_R=2048,variant_R=4096,
+                baseline_distance=b.distance_normalized,variant_distance=v['distance_normalized'],delta_distance_abs=delta,tolerance_distance=tol,
+                delta_iou_abs=di,tolerance_iou=1e-3,tested=True,passed=bool(delta<=tol and di<=1e-3)))
+            if (i+1)%20==0:print(f'[stability] {method}: {i+1}/100',flush=True)
+    df=pd.DataFrame(rows);out=ROOT/'results/stability';out.mkdir(parents=True,exist_ok=True);df.to_csv(out/'official_R_doubling.csv',index=False)
+    summary=dict(n_settings=len(df),n_vehicles=20,n_pass=int(df.passed.sum()),n_fail=int((~df.passed).sum()),wall_time_s=time.perf_counter()-t,
+        q_limitation='Official deliveries contain only q=4096. Actual algorithm output at q=8192 was not supplied; official q-doubling is NOT tested. Prototype q tests in pytest do not establish official q convergence.')
+    dump(out/'stability_summary.json',summary)
+    (ROOT/'reports/numerical_stability_report.md').write_text('# Official metric stability\n\n'
+        f'All 200 delivered settings from 20 vehicles tested with R=2048 → 4096, q fixed at 4096. Passed: {summary["n_pass"]}; failed: {summary["n_fail"]}.\n\n'
+        'Original tolerances: |Δ distance/D| ≤ max(1e−4, 0.02 × baseline); |Δ IoU| ≤ 0.001. No thresholds changed.\n\n'
+        +summary['q_limitation']+'\n\nThe original prototype stability report is retained in archive/previous_reports/. It is historical pipeline evidence.\n',encoding='utf-8')
+    print(summary,flush=True);return int(summary['n_fail']>0)

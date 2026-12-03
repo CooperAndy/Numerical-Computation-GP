@@ -1,0 +1,8 @@
+{
+  "n_settings": 200,
+  "n_vehicles": 20,
+  "n_pass": 200,
+  "n_fail": 0,
+  "wall_time_s": 605.5575845000021,
+  "q_limitation": "Official deliveries contain only q=4096. Actual algorithm output at q=8192 was not supplied; official q-doubling is NOT tested. Prototype q tests in pytest do not establish official q convergence."
+}
