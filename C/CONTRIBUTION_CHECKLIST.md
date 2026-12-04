@@ -1,6 +1,6 @@
 # C owner checklist — fill in only after doing each step yourself
 
-- [ ] Confirm all files are under `GP/C` and `GP/B_Delivery_to_D/src` exists.
+- [ ] Confirm all files are under `GP/C` and `GP/B_Delivery_to_D_updated/src` exists.
 - [ ] Run `python3 -m unittest discover -s C/tests -v`; record Python version.
 - [ ] Run `python3 C/run_all.py` on your own machine; keep the console transcript and generated CSV/figures.
 - [ ] Check the independent periodic system rows and 4-node diamond hand calculation.

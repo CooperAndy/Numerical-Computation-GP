@@ -5,13 +5,15 @@ operation-count analysis, and timing experiments for the vehicle-contour project
 
 ## Inputs used
 
-- A: the updated 20-vehicle `reference_v2` delivery.
-- B: the self-implemented dense partial-pivoted LU and periodic cubic spline.
-- D: the documented `.npy` plus `.json` prediction interface.
+- A: the updated 20-vehicle [data delivery](../../A_Delivery_updated/README.md).
+- B: the [updated spline delivery](../../B_Delivery_to_D_updated/README.md), including its dense partial-pivoted LU solver.
+- D: the [final evaluation package](../../D_Final/README.md), which consumes `.npy` predictions with JSON sidecars.
 
 The source packages are read-only inputs. This module does not modify A, B, or D.
 
 ## Validate E
+
+Run the commands on this page from `Part_E/E_module`.
 
 ```bash
 python run.py validate
@@ -21,9 +23,9 @@ python run.py validate
 
 ```bash
 python run.py predictions \
-  --a-root /path/to/A_Delivery_updated \
-  --b-root /path/to/B_Delivery_to_D \
-  --output results/predictions
+  --a-root ../../A_Delivery_updated \
+  --b-root ../../B_Delivery_to_D_updated \
+  --output reproduced/predictions
 ```
 
 Expected result: 20 samples x 5 node counts x 2 methods = 200 `.npy` files and
@@ -33,29 +35,30 @@ Expected result: 20 samples x 5 node counts x 2 methods = 200 `.npy` files and
 
 ```bash
 python run.py evaluate \
-  --d-root /path/to/D_module \
-  --reference-root /path/to/A_Delivery_updated/reference_v2 \
-  --predictions results/predictions \
-  --output results/official \
+  --d-root ../../D_Final \
+  --reference-root ../../D_Final/data/reference/A_Delivery_updated/reference_v2 \
+  --predictions reproduced/predictions \
+  --output reproduced/official \
   --R 2048
 ```
 
 This calls D's `Dataset`, `PredictionRecord`, reliability checks, symmetric
-distance, rasterisation, and IoU implementations. It writes one inspectable row for each
-of the 200 settings.
+distance, rasterisation, and IoU implementations. It writes one row for each of
+the 200 settings. The official comparison from the delivered predictions is available
+in [D_Final](../../D_Final/results/official/comparison).
 
 Summarise the official table with:
 
 ```bash
-python run.py summarize --raw results/official/vehicle_raw.csv \
-  --output results/official
+python run.py summarize --raw reproduced/official/vehicle_raw.csv \
+  --output reproduced/official
 ```
 
 ## Run cost experiments
 
 ```bash
 python run.py cost \
-  --b-root /path/to/B_Delivery_to_D \
+  --b-root ../../B_Delivery_to_D_updated \
   --output results/raw
 ```
 
@@ -66,7 +69,7 @@ validation, and D's geometric metrics.
 ## Controlled accuracy and figures
 
 ```bash
-python run.py analytic --b-root /path/to/B_Delivery_to_D
+python run.py analytic --b-root ../../B_Delivery_to_D_updated
 python run.py figures --output results/figures
 ```
 

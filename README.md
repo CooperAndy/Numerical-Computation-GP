@@ -57,11 +57,10 @@ Controlled analytic experiments complement the real-vehicle evaluation by examin
 | `B_Delivery_to_D_updated/` | Periodic cubic spline solver, validation and reconstructed contours |
 | `C/` | Independent validation, convergence experiments and error analysis |
 | `D_Final/` | Final real-vehicle evaluation, reliability analysis and comparison figures |
-| `D_module/` | Earlier evaluation implementation |
 | `Part_E/E_module/` | Linear interpolation baseline and computational cost experiments |
 | `NC_C_Dec03_E_Supplement/` | Error analysis report drafts and cross-module review documentation |
 
-`D_Final/` contains the final real-vehicle evaluation package. Earlier versions and archived results are retained for development history and provenance.
+`D_Final/` is the evaluation package for this repository. It contains the updated 20-vehicle reference data and the delivered B and E predictions used for the official comparison. Historical D material is documented in [the archive](D_Final/archive/README.md).
 
 ## Reproducibility
 
@@ -72,7 +71,7 @@ git clone https://github.com/CooperAndy/Numerical-Computation-GP.git
 cd Numerical-Computation-GP
 ```
 
-The project is implemented in Python. Module-specific dependencies, validation procedures and execution commands are documented in their respective README files.
+The project is implemented in Python. Use `A_Delivery_updated/` for the 20-vehicle dataset, `B_Delivery_to_D_updated/` for the spline implementation used by C and E, and `D_Final/` for real-vehicle evaluation. D can reproduce the official comparison from its packaged inputs. E's commands also support generating fresh predictions from A and B and evaluating them with D. Module-specific dependencies and commands are listed below.
 
 - [Module A — Data Preparation](A_Delivery_updated/README.md)
 - [Module B — Numerical Core](B_Delivery_to_D_updated/README.md)

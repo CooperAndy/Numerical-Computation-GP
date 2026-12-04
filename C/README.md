@@ -4,18 +4,18 @@
 
 ## 1. 放置位置（重要）
 
-你现在的 Finder 里应当是下面这个结构：
+从仓库根目录运行，目录结构如下：
 
 ```text
 GP/
 ├── A_Delivery_updated/
-├── B_Delivery_to_D/
+├── B_Delivery_to_D_updated/
 │   ├── src/
 │   │   ├── linear_system.py
 │   │   └── periodic_spline.py
 │   └── ...
-├── D_module/
-├── C/                       <-- 解压本 ZIP，把整个 C 文件夹放这里
+├── D_Final/
+├── C/
 │   ├── run_all.py
 │   ├── project_paths.py
 │   ├── experiments/
@@ -28,7 +28,7 @@ GP/
 └── 其他小组计划 .md / 项目 PDF
 ```
 
-**不要把 B 的 `src` 复制进 C，也不要把 C 放进 B 内部。** 本代码直接加载 `../B_Delivery_to_D/src/periodic_spline.py` 和 `linear_system.py`，使用 B 的实际实现，不重复实现数值核心。B 的包里曾附有旧的 A 的 10 辆车，这不影响 C 的解析实验。
+**请把 C 和 B 放在同一级目录。** C 默认从 `../B_Delivery_to_D_updated/src/` 加载 `periodic_spline.py` 和 `linear_system.py`。C 的解析实验使用已知真值的曲线。真实车辆评估及复现见 [D_Final](../D_Final/README.md)。
 
 ## 2. 在 macOS Terminal 里运行
 
@@ -56,7 +56,7 @@ python C/run_all.py
 如果 B 文件夹的名称或位置与截图不同，可以指定：
 
 ```bash
-python3 C/run_all.py --b-dir "/实际路径/B_Delivery_to_D"
+python3 C/run_all.py --b-dir "/实际路径/B_Delivery_to_D_updated"
 ```
 
 如果想单独调整评价网格，可以使用 `--q 32768`；如果想只跑较少点数用于调试，可设置 `--ms 8 16 32`，但最终报告应使用原计划的全部 `8,16,32,64,128`。`q` 必须能被最大 `m` 整除。

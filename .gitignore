@@ -18,6 +18,7 @@ Thumbs.db
 
 # Superseded delivery and local handoff archives
 /B_Delivery_to_D/
+/D_module/
 /zip/
 /NC_C_Part_Ready_to_Run.zip
 
