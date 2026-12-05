@@ -96,10 +96,19 @@ def benchmark_case(b_api, m: int, q: int, warmups: int, repeats: int):
     return rows
 
 
+def benchmark_cases(config: dict) -> list[tuple[int, int]]:
+    """Return the requested (m, q) cells once, preserving scan order."""
+    analytic_q = int(config["analytic_q"])
+    fixed_m = int(config["q_scan_fixed_m"])
+    requested = [(int(m), analytic_q) for m in config["m_values"]]
+    requested.extend((fixed_m, int(q)) for q in config["q_values"])
+    return list(dict.fromkeys(requested))
+
+
 def write_csv(path: Path, rows: list[dict], fieldnames: list[str]):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        writer = csv.DictWriter(stream, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -110,11 +119,8 @@ def run(config_path: Path, b_root: Path, output: Path):
     warmups = int(config["warmups"])
     repeats = int(config["repeats"])
     raw = []
-    for m in config["m_values"]:
-        raw.extend(benchmark_case(b_api, int(m), int(config["analytic_q"]), warmups, repeats))
-    fixed_m = int(config["q_scan_fixed_m"])
-    for q in config["q_values"]:
-        raw.extend(benchmark_case(b_api, fixed_m, int(q), warmups, repeats))
+    for m, q in benchmark_cases(config):
+        raw.extend(benchmark_case(b_api, m, q, warmups, repeats))
 
     grouped = {}
     for row in raw:

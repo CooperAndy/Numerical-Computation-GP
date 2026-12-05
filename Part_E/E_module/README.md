@@ -66,6 +66,25 @@ Outputs include every raw repetition, median/IQR summaries, operation-count rows
 and the captured execution environment. Core timings exclude disk I/O, plotting, SciPy
 validation, and D's geometric metrics.
 
+The `(m=64, q=16384)` cell belongs to both requested scans but is executed only once,
+so every timing cell contains exactly 20 repetitions.
+
+## Run official real-vehicle stage timing
+
+```bash
+python run.py vehicle-timing \
+  --a-root ../../A_Delivery_updated \
+  --b-root ../../B_Delivery_to_D_updated \
+  --d-root ../../D_Final \
+  --output results/raw
+```
+
+This experiment covers 20 vehicles, five node counts, two methods, and three
+repetitions: 600 unique timing rows. It separately records input reading,
+normalisation, fitting/solving, evaluation at `q=4096`, prediction output, and D's
+unchanged metric calculation at `R=2048`. `producer_total` measures reconstruction
+through saved output; `end_to_end_total` also includes D evaluation.
+
 ## Controlled accuracy and figures
 
 ```bash
@@ -75,4 +94,11 @@ python run.py figures --output results/figures
 
 The analytic experiment uses a half-step evaluation grid on the ellipse and repeats
 the maximum-error calculation with doubled `q`. Figures are rebuilt exclusively from the
-saved CSV evidence; the plotting code contains no hard-coded result values.
+saved CSV evidence; the plotting code contains no hard-coded result values. Figures 6 and
+7 use the official real-vehicle timing table for the accuracy-time and stage-time views.
+
+## Report handoff
+
+Copy or adapt [`docs/E_report_section.md`](docs/E_report_section.md) into Sections 3.2
+and 4 of the group report. It states the algorithm, operation counts, timing scope,
+measured results, and the limits of hardware-dependent timings.

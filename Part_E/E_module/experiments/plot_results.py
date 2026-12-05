@@ -138,18 +138,87 @@ def plot_analytic(accuracy_path: Path, timing_path: Path, output: Path):
     finish(output / "fig05_analytic_error_vs_time.png")
 
 
+def plot_vehicle_timing(timing_path: Path, output: Path):
+    rows = read_csv(timing_path)
+    fig, axes = plt.subplots(1, 2, figsize=(11.2, 4.3))
+    for axis, field, title in (
+        (axes[0], "median_producer_total_ms", "Reconstruction pipeline"),
+        (axes[1], "median_end_to_end_total_ms", "Including D evaluation"),
+    ):
+        for method in LABELS:
+            group = sorted(
+                (row for row in rows if row["method"] == method),
+                key=lambda row: int(row["m"]),
+            )
+            axis.plot(
+                [float(row[field]) for row in group],
+                [float(row["mean_distance_normalized"]) for row in group],
+                marker=MARKERS[method], color=COLORS[method], linewidth=2,
+                label=LABELS[method],
+            )
+            for row in group:
+                axis.annotate(
+                    f"m={row['m']}",
+                    (float(row[field]), float(row["mean_distance_normalized"])),
+                    xytext=(4, 4), textcoords="offset points", fontsize=7,
+                )
+        axis.set_xscale("log")
+        axis.set_yscale("log")
+        axis.set_xlabel("Median time per vehicle setting (ms)")
+        axis.set_title(title)
+        axis.grid(True, which="both", alpha=0.25)
+    axes[0].set_ylabel("Mean normalized contour distance")
+    axes[0].legend(frameon=False, fontsize=8)
+    fig.suptitle("Official 20-vehicle accuracy-time tradeoff (q=4096, R=2048)")
+    fig.tight_layout()
+    fig.savefig(output / "fig06_vehicle_distance_vs_time.png", dpi=220, bbox_inches="tight")
+    plt.close(fig)
+
+    stage_fields = (
+        ("median_read_inputs_ms", "Read inputs"),
+        ("median_preprocess_ms", "Preprocess"),
+        ("median_fit_total_ms", "Fit/solve"),
+        ("median_evaluate_ms", "Evaluate q points"),
+        ("median_output_ms", "Write output"),
+        ("median_metrics_ms", "D metrics"),
+    )
+    fig, axes = plt.subplots(1, 2, figsize=(11.2, 4.3), sharey=True)
+    for axis, method in zip(axes, LABELS):
+        group = sorted(
+            (row for row in rows if row["method"] == method),
+            key=lambda row: int(row["m"]),
+        )
+        ms = [int(row["m"]) for row in group]
+        for field, label in stage_fields:
+            axis.plot(ms, [float(row[field]) for row in group], marker="o", label=label)
+        axis.set_xscale("log", base=2)
+        axis.set_yscale("log")
+        axis.set_xticks(ms, [str(value) for value in ms])
+        axis.set_xlabel("Number of interpolation nodes, m")
+        axis.set_title(LABELS[method])
+        axis.grid(True, which="both", alpha=0.25)
+    axes[0].set_ylabel("Median stage time per vehicle setting (ms)")
+    axes[1].legend(frameon=False, fontsize=8, loc="best")
+    fig.suptitle("Real-vehicle stage timing (20 vehicles, 3 repetitions)")
+    fig.tight_layout()
+    fig.savefig(output / "fig07_vehicle_stage_time_vs_m.png", dpi=220, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--vehicle-summary", type=Path, required=True)
     parser.add_argument("--timing-summary", type=Path, required=True)
     parser.add_argument("--analytic", type=Path, required=True)
+    parser.add_argument("--vehicle-timing", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args(argv)
     args.output.mkdir(parents=True, exist_ok=True)
     plot_vehicle(args.vehicle_summary, args.output)
     plot_timing(args.timing_summary, args.output)
     plot_analytic(args.analytic, args.timing_summary, args.output)
-    print(f"wrote five figures to {args.output}")
+    plot_vehicle_timing(args.vehicle_timing, args.output)
+    print(f"wrote seven figures to {args.output}")
 
 
 if __name__ == "__main__":

@@ -37,6 +37,28 @@ def load_b_api(b_root: str | Path):
     return importlib.import_module(f"{package_name}.periodic_spline")
 
 
+def load_d_api(d_root: str | Path):
+    """Load D's data loader and evaluation pipeline without editing D's package."""
+    src_dir = Path(d_root).resolve() / "src"
+    init_file = src_dir / "__init__.py"
+    required = ("data_loader.py", "pipeline.py", "metrics.py", "rasterization.py")
+    if not init_file.is_file() or any(not (src_dir / name).is_file() for name in required):
+        raise FileNotFoundError(f"D root does not contain the expected src files: {d_root}")
+    package_name = "_official_member_d_src"
+    if package_name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(
+            package_name, init_file, submodule_search_locations=[str(src_dir)]
+        )
+        if spec is None or spec.loader is None:
+            raise ImportError(f"cannot load D package from {src_dir}")
+        module = importlib.util.module_from_spec(spec)
+        sys.modules[package_name] = module
+        spec.loader.exec_module(module)
+    data_loader = importlib.import_module(f"{package_name}.data_loader")
+    pipeline = importlib.import_module(f"{package_name}.pipeline")
+    return data_loader, pipeline
+
+
 def reconstruct_b(nodes_xy, nodes_t, q: int, b_api) -> np.ndarray:
     spline = b_api.fit_periodic_spline(nodes_t, nodes_xy)
     query = np.arange(int(q), dtype=np.float64) / float(q)
