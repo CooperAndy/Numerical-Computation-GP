@@ -1,9 +1,0 @@
-[reproduce] 751 authoritative input files verified
-[reproduce] ['experiments/report_environment.py', '--check']: exit 0, 5.6s
-[reproduce] ['-m', 'pytest', '--junitxml=C:\\Users\\a1369\\Documents\\Codex\\2026-12-02\\e-university-uic-numerical-computation-goup\\work\\fresh\\D_Final\\results\\reproduction\\fresh_run\\pytest.xml']: exit 0, 172.6s
-[reproduce] ['experiments/run_dataset_qa.py']: exit 0, 10.7s
-[reproduce] ['experiments/run_official_evaluation.py', '--method-id', 'B_Periodic_Cubic_Spline']: exit 0, 83.9s
-[reproduce] ['experiments/run_official_evaluation.py', '--method-id', 'E_Periodic_Linear']: exit 0, 83.1s
-[reproduce] ['experiments/run_method_comparison.py']: exit 0, 7.1s
-[reproduce] ['experiments/run_stability_check.py']: exit 0, 429.1s
-[reproduce] ['experiments/investigate_tracing_artefacts.py']: exit 0, 0.8s

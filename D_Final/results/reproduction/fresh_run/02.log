@@ -1,6 +1,0 @@
-[qa] 1460 checks over 20 samples — 1453 pass / 0 fail / 7 warn
-[qa] wrote C:\Users\a1369\Documents\Codex\2026-12-02\e-university-uic-numerical-computation-goup\work\fresh\D_Final\results\dataset_qa.csv (1460 rows, 7 non-PASS)
-[qa] wrote C:\Users\a1369\Documents\Codex\2026-12-02\e-university-uic-numerical-computation-goup\work\fresh\D_Final\results\dataset_summary.json
-[qa] wrote C:\Users\a1369\Documents\Codex\2026-12-02\e-university-uic-numerical-computation-goup\work\fresh\D_Final\reports\dataset_qa_report.md
-[qa] wrote 20 visual QA figures -> C:\Users\a1369\Documents\Codex\2026-12-02\e-university-uic-numerical-computation-goup\work\fresh\D_Final\figures\qa
-[qa] PASS: 1453/1460 checks (7 warnings)

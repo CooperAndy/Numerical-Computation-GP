@@ -9,7 +9,7 @@
   "environment": {
     "python": "3.11.9",
     "implementation": "CPython",
-    "platform": "Windows-10-10.0.26200-SP0",
+    "platform": "Windows-10-10.0.26300-SP0",
     "system": {
       "os": "Windows",
       "release": "10",
@@ -26,8 +26,8 @@
       "pytest": "8.4.2"
     }
   },
-  "source": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\results\\official\\B_Periodic_Cubic_Spline\\predictions",
-  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\data\\reference\\A_Delivery_updated\\reference_v2",
+  "source": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Submission\\results\\official\\B_Periodic_Cubic_Spline\\predictions",
+  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Submission\\data\\reference\\A_Delivery_updated\\reference_v2",
   "prediction_sha256": {
     "tud_29000-sml_m128.json": "c30caa4e7181bc24aeae85ed09119f9b40d5e07c43968149d72c5a4d04bae7cc",
     "tud_29000-sml_m128.npy": "2b04ffa211acf6de0076b60339233b8806fd288ed02f987c67f6b39b641b3ee0",
@@ -231,8 +231,8 @@
     "tud_car-pic122-sml_m64.npy": "48b60c43a6ba13848c8cf67788487f2a85d3a14e5f76600c4899d152ae7ba2b6"
   },
   "coordinate_system": "pixel",
-  "wall_time_s": 32.41594940000141,
-  "timestamp": "2026-12-02T22:08:48+0800",
+  "wall_time_s": 83.18551999999909,
+  "timestamp": "2026-12-05T15:07:08+0800",
   "coordinates_unchanged": true,
   "ownership": "D evaluates delivered predictions; B/E own their algorithms"
 }

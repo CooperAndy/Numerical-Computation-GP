@@ -1,0 +1,70 @@
+{
+  "full_version_preserved": true,
+  "full_version_files_checked": 1893,
+  "original_zips_preserved": true,
+  "original_zip_count": 9,
+  "core_modules_byte_identical": [
+    "metrics.py",
+    "curve_validation.py",
+    "rasterization.py",
+    "pipeline.py",
+    "data_loader.py",
+    "integration.py",
+    "qa.py"
+  ],
+  "authoritative_input_files_byte_identical": 687,
+  "official_settings_reproduced": 200,
+  "official_csv_files_compared": 16,
+  "max_metric_or_statistical_difference": 0.0,
+  "stability": [
+    {
+      "file": "official_q_doubling.csv",
+      "rows": 18,
+      "max_numeric_difference": 0.0,
+      "all_match": true
+    },
+    {
+      "file": "official_R_doubling.csv",
+      "rows": 200,
+      "max_numeric_difference": 0.0,
+      "all_match": true
+    }
+  ],
+  "tests_passed": 77,
+  "test_failures": 0,
+  "tests_skipped": 0,
+  "official_R_passes": 200,
+  "official_q_passes": 18,
+  "q_baselines_bitwise_identical": 18,
+  "official_B_tracing_curves": 100,
+  "figures": [
+    "01_mean_distance.png",
+    "02_mean_iou.png",
+    "03_per_vehicle_distance.png",
+    "04_per_vehicle_iou.png",
+    "06_paired_differences.png",
+    "08_representative_overlays.png",
+    "10_flagged_geometry.png",
+    "11_numerical_stability.png"
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "system": {
+      "os": "Windows",
+      "release": "10",
+      "machine": "AMD64"
+    },
+    "executable": "C:\\Users\\a1369\\Documents\\Codex\\2026-12-02\\e-university-uic-numerical-computation-goup\\work\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.7",
+      "pandas": "2.3.3",
+      "Pillow": "12.0.0",
+      "shapely": "2.1.2",
+      "pytest": "8.4.2"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "B": {
+    "archive": "B_Delivery_to_D_updated.zip",
+    "archive_sha256": "83c8993ab6ce88e041e462ed659c35af4680fb92d50e67468e310b92d21ff54d",
+    "files": {
+      "src/__init__.py": "c3ab3d0beee3c64d2fbf961f7c773f41ab79eebb4caada13f2eb2fc1cb9b44ed",
+      "src/linear_system.py": "ea2015ced512aa696cc01ab4091b081bbbd082fdfc2facc533d23b3ea67799fb",
+      "src/periodic_spline.py": "19b63326a8049972119360f2e029bfddc599b1f9877da6c53837835947466426",
+      "experiments/reconstruct_for_d.py": "105e0bc9ce0bcc8d6dc047715abed07d57460ece9034a32ab47cb946b4f98c13"
+    }
+  },
+  "E": {
+    "archive": "Part_E.zip",
+    "archive_sha256": "9c931be83c5822e45a96dfa5e2ce9bf3cc2c3a1cab0104fb36bf2cb287324c35",
+    "files": {
+      "src/__init__.py": "4131ae6916fc46ab6be5eacfe4184880cb154d56a7be4d3d72139664f49f3f09",
+      "src/baseline.py": "679072eea0c302248334d3349f4ef20dec7bf8940fd1ce1b91be5269753c13a1",
+      "src/adapters.py": "7175413f1b3370008c9b9ff4586075bca6d1d8f242bacd043b8099de1f37045d",
+      "experiments/official_predictions.py": "38e28cbb8df789218aa8fffb893e87e24442aabd5a7adc66dac4710dc1fc6015"
+    }
+  }
+}

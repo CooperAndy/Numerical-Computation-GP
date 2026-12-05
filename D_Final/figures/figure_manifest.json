@@ -1,0 +1,49 @@
+[
+  {
+    "file": "01_mean_distance.png",
+    "description": "Mean \u00b1 sample SD across 20 vehicles at each m; error bars are SD, not SEM.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "02_mean_iou.png",
+    "description": "Mean \u00b1 sample SD across 20 vehicles at each m; error bars are SD, not SEM.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "03_per_vehicle_distance.png",
+    "description": "Each linked pair is one vehicle, averaged over m=16,32,64,128,256.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "04_per_vehicle_iou.png",
+    "description": "Each linked pair is one vehicle, averaged over m=16,32,64,128,256.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "06_paired_differences.png",
+    "description": "One difference per independent vehicle; zero indicates a tie.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "08_representative_overlays.png",
+    "description": "Unmodified official curves over authoritative A mask; x,y in original pixels, y downward.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "10_flagged_geometry.png",
+    "description": "Every flagged vehicle-density setting is displayed at its actual m; complete diagnostics are in official_flagged.csv.",
+    "n_vehicles": 20,
+    "source": "results/official/comparison/comparison_raw.csv"
+  },
+  {
+    "file": "11_numerical_stability.png",
+    "description": "Absolute metric change divided by the original tolerance; R: 200 settings/20 vehicles; q: 18 pairs/3 vehicles",
+    "source": "results/stability/official_R_doubling.csv and official_q_doubling.csv"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "n_vehicles": 3,
+  "n_densities": 3,
+  "n_methods": 2,
+  "n_paired_checks": 18,
+  "baseline_q": 4096,
+  "refinement_q": 8192,
+  "R": 2048,
+  "n_pass": 18,
+  "n_fail": 0,
+  "sample_ids": [
+    "tud_29060-sml",
+    "tud_354002-sml",
+    "tud_29045-sml"
+  ],
+  "max_delta_distance_normalized_abs": 9.785757262229921e-08,
+  "max_delta_iou_abs": 0.0007497385036272508,
+  "baseline_bitwise_identical_count": 18,
+  "max_baseline_coordinate_difference_px": 0.0,
+  "wall_time_s": 37.38302439999825,
+  "thresholds": {
+    "normalized_distance": "max(1e-4, 0.02 * baseline)",
+    "iou": 0.001
+  },
+  "teammate_reference_note": "Teammate claimed 18/18 and approx 0.000506 IoU change; not used as input or as a pass criterion.",
+  "environment": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "system": {
+      "os": "Windows",
+      "release": "10",
+      "machine": "AMD64"
+    },
+    "executable": "C:\\Users\\a1369\\Documents\\Codex\\2026-12-02\\e-university-uic-numerical-computation-goup\\work\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.7",
+      "pandas": "2.3.3",
+      "Pillow": "12.0.0",
+      "shapely": "2.1.2",
+      "pytest": "8.4.2"
+    }
+  },
+  "provenance_file": "official_q_doubling_provenance.json",
+  "csv_sha256": "b82a582a847a82f4549e98df416a2325a17e2cb6941e5eca5ec4a4aab0712ffd"
+}

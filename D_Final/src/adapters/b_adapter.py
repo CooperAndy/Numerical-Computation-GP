@@ -91,14 +91,7 @@ DEFAULT_ROOT_PREFIX = "B_Delivery_to_D"
 
 #: candidate locations of the delivered archive/folder, searched in order
 B_SOURCE_DEFAULTS = (
-    "archive/fixtures/B_Delivery_to_D_predictions_only.zip", # historical tests only; final CLI uses explicit local predictions
-    "B_Delivery_to_D.zip",                  # inside D_module/
-    "../B_Delivery_to_D.zip",               # project root next to D_module/
-    "B_Delivery_to_D",                      # already-extracted folder
-    "../B_Delivery_to_D",
-    # regenerated for the 20-vehicle dataset by B's own script:
-    "results/official/B_Periodic_Cubic_Spline/delivery_20veh",
-    "../B20_output",
+    "results/official/B_Periodic_Cubic_Spline/predictions",
 )
 
 
@@ -196,11 +189,10 @@ def open_source(source: str | Path | None = None) -> tuple[_Source, Path]:
     """Open B's delivery read-only. Returns (source, resolved_origin_path)."""
     if source is None:
         here = Path(__file__).resolve()
-        d_module = here.parents[1]                    # .../D_module
-        base = Path.cwd()
+        d_module = here.parents[2]                    # package root; no historical/cwd fallback
         tried = []
         for rel in B_SOURCE_DEFAULTS:
-            for root in (d_module, base, d_module.parent):
+            for root in (d_module,):
                 cand = (root / rel)
                 tried.append(str(cand))
                 if cand.exists():
@@ -213,7 +205,7 @@ def open_source(source: str | Path | None = None) -> tuple[_Source, Path]:
             raise DeliveryError(
                 "could not find member B's delivery. Looked for "
                 + ", ".join(B_SOURCE_DEFAULTS) + " near " + str(d_module)
-                + " and " + str(base) + ". Pass --source /path/to/B_Delivery_to_D.zip.")
+                + ". Historical deliveries require an explicit --source path.")
     path = Path(source).expanduser()
     if not path.exists():
         raise DeliveryError(f"B delivery not found: {path}")
@@ -556,7 +548,7 @@ def iter_records(source_path: str | Path | None = None, *, dataset=None,
 def load_b_predictions(source_path: str | Path | None = None, *, dataset=None,
                        curves_subdir: str | None = None,
                        method_id: str | None = None) -> list:
-    """All of B's curves as D records (50 for the current delivery)."""
+    """All B curves as D records; implicit source is the official 100-curve directory."""
     recs = [r for r, _ in iter_records(source_path, dataset=dataset,
                                        curves_subdir=curves_subdir, method_id=method_id,
                                        strict=True)]

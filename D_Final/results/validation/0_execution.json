@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "--junitxml=results/validation/pytest.xml"
+  ],
+  "exit_code": 0,
+  "seconds": 10.480373900005361,
+  "log": "pytest.log"
+}

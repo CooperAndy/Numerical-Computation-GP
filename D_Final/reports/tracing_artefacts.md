@@ -1,6 +1,7 @@
 # Tracing artefacts in A's reference contours
 
-* dataset: `E:\university\uic\Numerical Computation\Goup Project\D_Final\data\reference\A_Delivery_updated\reference_v2` · 20 samples · densities [16, 32, 64, 128, 256]
+* dataset: `E:\university\uic\Numerical Computation\Goup Project\D_Submission\data\reference\A_Delivery_updated\reference_v2` · 20 samples · densities [16, 32, 64, 128, 256]
+* official B source: `E:\university\uic\Numerical Computation\Goup Project\D_Submission\results\official\B_Periodic_Cubic_Spline\predictions`; grid validation: 20 vehicles x 5 densities = 100 unique settings (no archive fallback)
 * full table: `results/tracing_artefacts.csv` · diagnosis only: no sample was excluded and no QA tolerance was changed
 
 ## Samples carrying a retraced whisker
@@ -37,8 +38,16 @@
 
 ## Does it propagate into the reconstructions?
 
-* reconstructions checked: 50 (member B's delivered curves)
-* no reconstruction self-intersects
+* reconstructions checked: 100 (member B's delivered curves)
+* **settings whose reconstruction self-intersects:**
+
+  | sample | m | closest node pair (px) | crossing point (px) | distance from the whisker (px) |
+  |---|---|---|---|---|
+  | `tud_354072-sml` | 32 | 3.2898 | [(124.55, 66.936)] | [4.58] |
+  | `tud_354072-sml` | 256 | 0.0515 | [(129.887, 68.889)] | [0.16] |
+
+  Two different mechanisms, told apart by the last two columns: a crossing **at** the whisker with a near-coincident knot pair is the whisker itself (the spline is asked to pass through two knots that are microscopically apart), whereas a crossing some distance away with normal knot spacing is local ringing next to a sharp pixel step - a property of the interpolant on a staircase contour, which the whisker may or may not have provoked. D reports both as `self_crossing` and keeps the metrics either way.
+
 
 ## Reading
 

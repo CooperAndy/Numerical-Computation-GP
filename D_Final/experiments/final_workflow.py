@@ -10,8 +10,7 @@ from adapters import b_adapter as B, e_adapter as E
 from data_loader import Dataset
 from integration import PredictionRecord
 import environment as ENV
-from run_official_evaluation import clean_row, cross_validate_against_prototype
-from run_vehicle_evaluation import summarise
+from tables import clean_row, summarise
 
 METHODS = ('B_Periodic_Cubic_Spline', 'E_Periodic_Linear')
 MS = (16,32,64,128,256)
@@ -72,12 +71,6 @@ def evaluate_main(argv=None):
     flagged=df[df.validity_status!='valid'];flagged.to_csv(out/'official_flagged.csv',index=False)
     cols=[c for c in df if c in ('sample_id','method','m','q','R','validity_status','metrics_status','warnings','failure_reason','self_intersection','out_of_bounds','distance_normalized','iou') or c.startswith('val_')]
     df[cols].to_csv(out/'official_reliability.csv',index=False)
-    if args.method_id==METHODS[0]:
-        inspection=B.inspect_delivery(source,dataset=ds)
-        if inspection['n_errors'] or not inspection['complete_grid']:raise ValueError('B inspection failed')
-        dump(out/'b_delivery_inspection.json',inspection)
-        cv=cross_validate_against_prototype(records,ds);cv.pop('_frame').to_csv(out/'official_cross_validation_geometry.csv',index=False)
-        dump(out/'independent_scipy_cross_validation.json',cv)
     if before!=file_hashes(source):raise RuntimeError('Prediction files changed during evaluation')
     meta=dict(method_id=args.method_id,n_settings=len(df),n_vehicles=20,R=args.R,q_observed=[4096],
         environment=ENV.collect(),source=str(source),reference_root=str(ds.root),

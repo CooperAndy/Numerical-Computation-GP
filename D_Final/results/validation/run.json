@@ -1,0 +1,64 @@
+{
+  "environment": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "system": {
+      "os": "Windows",
+      "release": "10",
+      "machine": "AMD64"
+    },
+    "executable": "C:\\Users\\a1369\\Documents\\Codex\\2026-12-02\\e-university-uic-numerical-computation-goup\\work\\.venv\\Scripts\\python.exe",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.7",
+      "pandas": "2.3.3",
+      "Pillow": "12.0.0",
+      "shapely": "2.1.2",
+      "pytest": "8.4.2"
+    }
+  },
+  "stages": [
+    {
+      "stage": "Dataset/reference-mask QA",
+      "exit_code": 0,
+      "seconds": 4.205874699997366
+    },
+    {
+      "stage": "B_Periodic_Cubic_Spline evaluation",
+      "exit_code": 0,
+      "seconds": 83.1923831999884
+    },
+    {
+      "stage": "E_Periodic_Linear evaluation",
+      "exit_code": 0,
+      "seconds": 92.20658849999018
+    },
+    {
+      "stage": "Paired vehicle statistics and research figures",
+      "exit_code": 0,
+      "seconds": 8.149927699996624
+    },
+    {
+      "stage": "Tracing: complete official 100-curve B grid",
+      "exit_code": 0,
+      "seconds": 1.693260800006101
+    },
+    {
+      "stage": "Official R-doubling: 200 settings",
+      "exit_code": 0,
+      "seconds": 643.9819755999924
+    },
+    {
+      "stage": "Official q-doubling: 18 paired checks",
+      "exit_code": 0,
+      "seconds": 37.43110539999907
+    },
+    {
+      "stage": "Numerical stability figure",
+      "exit_code": 0,
+      "seconds": 1.2316943000041647
+    }
+  ]
+}

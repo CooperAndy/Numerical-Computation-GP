@@ -18,11 +18,10 @@ def flagged_settings(df):
     return list(df.loc[df.validity_status.ne("valid"), ["sample_id", "m"]].drop_duplicates().itertuples(index=False, name=None))
 
 def make_figures(df,ds):
-    out=ROOT/'figures/official/comparison';out.mkdir(parents=True,exist_ok=True)
+    out=ROOT/'figures';out.mkdir(parents=True,exist_ok=True)
     manifest=[]
     def save(fig,name,description):
         fig.savefig(out/(name+'.png'),dpi=180)
-        fig.savefig(out/(name+'.svg'))
         plt.close(fig);manifest.append(dict(file=name+'.png',description=description,n_vehicles=20,source='results/official/comparison/comparison_raw.csv'))
     def setup(ax,x,y):
         ax.set(xlabel=x,ylabel=y);ax.grid(alpha=.22);ax.spines[['top','right']].set_visible(False)
@@ -46,28 +45,12 @@ def make_figures(df,ds):
             ax.set_yticks(ys,labels=[s.removeprefix('tud_') for s in ids]);ax.invert_yaxis();setup(ax,label,'Vehicle');ax.legend()
             ax.set_title('Official comparison · n = 20 vehicles · arithmetic mean across five densities')
             save(fig,name,'Each linked pair is one vehicle, averaged over m=16,32,64,128,256.')
-        fig,axes=plt.subplots(1,2,figsize=(11,5),layout='constrained')
-        for ax,metric,label in zip(axes,['distance_normalized','iou'],['Mean symmetric contour distance / D','Mean (1 − IoU)']):
-            agg=mean_sd(df,metric)
-            for method,c,mk in zip(METHODS,COLORS,MARKERS):
-                g=agg.loc[method];y=g['mean'] if metric!='iou' else 1-g['mean']
-                if (y<=0).any():raise ValueError('Nonpositive official accuracy on log axis')
-                ax.plot(g.index,y,marker=mk,color=c,label=method)
-            ax.set_xscale('log',base=2);ax.set_yscale('log');setup(ax,'Sampling nodes m',label);ax.legend()
-        fig.suptitle('Accuracy vs. density · n = 20 vehicles · pixel staircase references')
-        save(fig,'05_accuracy_vs_density','Log axes show observed error; no smooth-curve convergence order is claimed.')
         fig,axes=plt.subplots(1,2,figsize=(11,8),layout='constrained')
         for ax,metric,label in zip(axes,['distance_normalized','iou'],['Δ symmetric distance / D (B − E)','Δ IoU (B − E)']):
             vals=[pv.loc[(sid,METHODS[0]),metric]-pv.loc[(sid,METHODS[1]),metric] for sid in ids]
             ax.scatter(vals,ys,color=COLORS[0],marker='D');ax.axvline(0,color='.3',ls='--');ax.set_yticks(ys,labels=[s.removeprefix('tud_') for s in ids]);ax.invert_yaxis();setup(ax,label,'Vehicle')
         fig.suptitle('Paired vehicle differences · n = 20 · five densities averaged per vehicle')
         save(fig,'06_paired_differences','One difference per independent vehicle; zero indicates a tie.')
-        categories=['Warnings','Invalid','NA metrics','Self intersection','Out of bounds'];fig,ax=plt.subplots(figsize=(10,5),layout='constrained');xs=np.arange(5)
-        for i,(method,c) in enumerate(zip(METHODS,COLORS)):
-            d=df[df.method==method];counts=[d.validity_status.eq('valid_with_warnings').sum(),d.validity_status.eq('invalid').sum(),d.metrics_status.eq('NA').sum(),d.self_intersection.eq(True).sum(),d.out_of_bounds.eq(True).sum()]
-            bars=ax.bar(xs+(i-.5)*.36,counts,width=.36,color=c,label=method,hatch='' if i==0 else '//');ax.bar_label(bars,padding=3)
-        ax.set_xticks(xs,labels=categories);setup(ax,'Diagnostic categories (may overlap)','Settings flagged / 100 per method');ax.set_ylim(0,max(5,ax.get_ylim()[1]*1.2));ax.legend();ax.set_title('Reliability · n = 20 vehicles × 5 densities per method')
-        save(fig,'07_reliability','Counts use 100 repeated settings per method and are not independent vehicle counts.')
         def load(sid,method,m):
             folder=ROOT/'results/official'/method/'predictions'
             filename=f'{sid}_m{m}.npy' if method==METHODS[0] else f'{sid}__{method}__m{m}.npy'
@@ -85,7 +68,6 @@ def make_figures(df,ds):
             save(fig,name,'Unmodified official curves over authoritative A mask; x,y in original pixels, y downward.')
         ranking=df.groupby('sample_id').distance_normalized.mean().sort_values()
         overlays([(ranking.index[len(ranking)//2],0)],'08_representative_overlays','Representative vehicle: median pooled distance rank · n = 20 vehicles')
-        overlays([(ranking.index[0],0),(ranking.index[-1],0)],'09_best_worst','Lowest and highest pooled vehicle mean distance · selected over both methods and all m')
         settings=flagged_settings(df)
         if settings:
             fig,axes=plt.subplots((len(settings)+2)//3,3,figsize=(13,4*((len(settings)+2)//3)),layout='constrained',squeeze=False)
@@ -103,11 +85,29 @@ def make_figures(df,ds):
             handles,labels=axes.flat[0].get_legend_handles_labels();fig.legend(handles,labels,loc='outside lower center',ncol=3,fontsize=8)
             fig.suptitle(f'All {len(settings)} flagged settings · fleet n = 20 vehicles · official curves unchanged')
             save(fig,'10_flagged_geometry','Every flagged vehicle-density setting is displayed at its actual m; complete diagnostics are in official_flagged.csv.')
+    stability_figure(out)
+    manifest.append(dict(file="11_numerical_stability.png",description="Absolute metric change divided by the original tolerance; R: 200 settings/20 vehicles; q: 18 pairs/3 vehicles",source="results/stability/official_R_doubling.csv and official_q_doubling.csv"))
     (out/'figure_manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
-    # Method-specific figures show the same official source and retain clear identity.
-    for method in METHODS:
-        target=ROOT/'figures/official'/method;target.mkdir(parents=True,exist_ok=True)
-        fig,axes=plt.subplots(1,2,figsize=(10,4.5),layout='constrained');sub=df[df.method==method]
-        for ax,metric,label in zip(axes,['distance_normalized','iou'],['Symmetric contour distance / D','IoU']):
-            g=sub.groupby('m')[metric].agg(['mean','std']);ax.errorbar(g.index,g['mean'],yerr=g['std'],marker='o',capsize=3);ax.set(xlabel='Sampling nodes m',ylabel=label);ax.set_xscale('log',base=2);ax.grid(alpha=.2)
-        fig.suptitle(f'{method}\nn = 20 vehicles · mean ± SD');fig.savefig(target/'official_accuracy.png',dpi=180);plt.close(fig)
+
+
+def stability_figure(out):
+    """Observed change / original tolerance, with one point per official paired check."""
+    import pandas as pd
+    fig,axes=plt.subplots(2,2,figsize=(11,7),layout='constrained')
+    for row,(filename,label,dist,dist_tol) in enumerate([
+        ('official_R_doubling.csv','R doubling: 200 settings, 20 vehicles','delta_distance_abs','tolerance_distance'),
+        ('official_q_doubling.csv','q doubling: 18 pairs, 3 vehicles','delta_distance_normalized_abs','tolerance_distance')]):
+        data=pd.read_csv(ROOT/'results/stability'/filename)
+        for col,(metric,tolerance,ylabel) in enumerate([(dist,dist_tol,'|Δ normalized distance| / limit'),('delta_iou_abs','tolerance_iou','|Δ IoU| / 0.001')]):
+            ax=axes[row,col]
+            for method,color,marker in zip(METHODS,COLORS,MARKERS):
+                part=data[data.method==method]
+                ax.scatter(np.arange(len(part)),part[metric]/part[tolerance],s=15,color=color,marker=marker,label=method,alpha=.8)
+            ax.axhline(1,color='black',ls='--',label='Acceptance limit')
+            ax.set(xlabel='Check index within method',ylabel=ylabel,title=label,ylim=(-.04,1.08))
+            ax.grid(alpha=.2)
+    handles,labels=axes[0,0].get_legend_handles_labels()
+    fig.legend(handles,labels,loc='outside lower center',ncol=3,fontsize=8)
+    fig.suptitle('Official numerical stability · original thresholds unchanged')
+    fig.savefig(Path(out)/'11_numerical_stability.png',dpi=180)
+    plt.close(fig)

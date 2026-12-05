@@ -1,0 +1,9 @@
+# Individual contribution: member D
+
+D's contribution is the evaluation and reliability study: equal-arclength symmetric mean contour distance with exact point-to-segment distances; original-resolution IoU/rasterization; consistent pixel/normalized coordinates; self-intersection and bounds diagnostics; authoritative dataset QA; strict read-only B/E integration; 200-setting evaluation; 20-vehicle paired statistics; official q/R evaluation-sensitivity experiments; research figures and reproducibility documentation.
+
+B implements the periodic cubic spline and dense partial-pivot LU. E implements Periodic Linear and owns their computational-cost experiments. A supplies the reference contours/masks/nodes. These are inputs to D, not D's algorithm implementation. D calls the unchanged original B/E APIs for q-doubling and credits their source, with version fingerprints; full B/E code is kept outside D's package.
+
+The academic cleanup preserves seven original core math/data/QA modules byte-for-byte. It reduces duplicated experimental orchestration, historical evidence and development engineering, not the validated numerical mechanism. Table cleaning, summary aggregation and paired-statistics functions are retained from D_Final; obsolete prototype comparison outputs are removed from the official runner. A small prototype helper remains only because the unchanged prediction interface imports it and coordinate tests use it; it is not an official method.
+
+The student should be able to explain the distance formula and closing-segment handling; why normalization divides by D once; how masks are filled; why warnings remain scored; why the independent unit is 20 vehicles; why R costs roughly R²; and what the 18 q and 200 R sensitivity checks do and do not establish. AI assistance is declared separately, without claiming student/team review has already occurred.

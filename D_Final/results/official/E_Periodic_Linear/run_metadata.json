@@ -9,7 +9,7 @@
   "environment": {
     "python": "3.11.9",
     "implementation": "CPython",
-    "platform": "Windows-10-10.0.26200-SP0",
+    "platform": "Windows-10-10.0.26300-SP0",
     "system": {
       "os": "Windows",
       "release": "10",
@@ -26,8 +26,8 @@
       "pytest": "8.4.2"
     }
   },
-  "source": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\results\\official\\E_Periodic_Linear\\predictions",
-  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\data\\reference\\A_Delivery_updated\\reference_v2",
+  "source": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Submission\\results\\official\\E_Periodic_Linear\\predictions",
+  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Submission\\data\\reference\\A_Delivery_updated\\reference_v2",
   "prediction_sha256": {
     "tud_29000-sml__E_Periodic_Linear__m128.json": "947b426e70033162c15fa9be50e608cffb6fc1c088c4105f311ccfe7e50a95da",
     "tud_29000-sml__E_Periodic_Linear__m128.npy": "6a81002c1a41b1e72ebb9ac95dc3eebb01736779fdd35b5ed3091c08e76aaee6",
@@ -231,8 +231,8 @@
     "tud_car-pic122-sml__E_Periodic_Linear__m64.npy": "1efe2bcdb48b546f9035f14eb28e5bc42065cf453e6e51bb8bfde3443eb89e3b"
   },
   "coordinate_system": "pixel",
-  "wall_time_s": 36.23589360000187,
-  "timestamp": "2026-12-02T22:09:26+0800",
+  "wall_time_s": 92.19756220000272,
+  "timestamp": "2026-12-05T15:08:40+0800",
   "coordinates_unchanged": true,
   "ownership": "D evaluates delivered predictions; B/E own their algorithms"
 }

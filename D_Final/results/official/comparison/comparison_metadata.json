@@ -8,11 +8,11 @@
     "B_Periodic_Cubic_Spline",
     "E_Periodic_Linear"
   ],
-  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Final\\data\\reference\\A_Delivery_updated\\reference_v2",
+  "reference_root": "E:\\university\\uic\\Numerical Computation\\Goup Project\\D_Submission\\data\\reference\\A_Delivery_updated\\reference_v2",
   "environment": {
     "python": "3.11.9",
     "implementation": "CPython",
-    "platform": "Windows-10-10.0.26200-SP0",
+    "platform": "Windows-10-10.0.26300-SP0",
     "system": {
       "os": "Windows",
       "release": "10",
@@ -33,7 +33,7 @@
   "n_na": 0,
   "n_invalid": 0,
   "raw_sha256": {
-    "B_Periodic_Cubic_Spline": "3517aab81d0f1c47cb4294f304f061c4b6be4955c36415745b8c415796664d04",
-    "E_Periodic_Linear": "e1934b5791934433486888584a990e65e53a25b1ff4c444ef176827eec5bcb5c"
+    "B_Periodic_Cubic_Spline": "c2699ef68d0ddfb63579592d3e8934a7e85d986f22cd8090f07a65f2cef1f076",
+    "E_Periodic_Linear": "13480e144a5be3f9ea99ac10dac8ed274f71c4bb84dd25c69506666c8c9192ab"
   }
 }

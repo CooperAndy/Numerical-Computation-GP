@@ -1,0 +1,17 @@
+{
+  "sample_ids": [
+    "tud_29060-sml",
+    "tud_354002-sml",
+    "tud_29045-sml"
+  ],
+  "m_values": [
+    16,
+    64,
+    256
+  ],
+  "baseline_q": 4096,
+  "refinement_q": 8192,
+  "R": 2048,
+  "selection_rule": "Top 3 by corner_density_per_100px + lower_region_corners + 0.5 * concave_turn_sum_deg on authoritative 20-vehicle A data; src/sample_selection.py unchanged",
+  "configuration_origin": "Existing D selection rule and legacy 18-cell layout reused. No separate teammate official q-doubling script/config found in supplied project or B/E archives; independent rerun, not copied teammate measurements."
+}

@@ -20,6 +20,8 @@ Nothing is excluded and no threshold is changed: this is diagnosis, not filterin
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import sys
 from pathlib import Path
 
@@ -35,7 +37,7 @@ from curve_validation import (degenerate_backtrack_spikes, self_intersection_inf
                               signed_area)
 from data_loader import Dataset, strip_duplicate_endpoint  # noqa: E402
 from metrics import polyline_length, point_to_polyline_distance  # noqa: E402
-from paths import reports_dir, results_dir        # noqa: E402
+from paths import module_root, reports_dir, results_dir        # noqa: E402
 from rasterization import rasterize_curve         # noqa: E402
 from metrics import calculate_iou                 # noqa: E402
 
@@ -86,23 +88,36 @@ def crossing_locations(curve: np.ndarray, limit: int = 4) -> list:
     return out[:limit]
 
 
+def official_b_source():
+    return module_root() / "results/official/B_Periodic_Cubic_Spline/predictions"
+
+
+def load_official_curves(dataset, source=None):
+    """Fail before report generation unless the official 20 x 5 grid is complete."""
+    if len(dataset) != 20 or dataset.errors:
+        raise ValueError("Official tracing requires 20 authoritative vehicles without load errors")
+    origin = Path(source).resolve() if source is not None else official_b_source().resolve()
+    records = b_adapter.load_b_predictions(origin, dataset=dataset)
+    expected = {(sid, m) for sid in dataset.by_id for m in MS}
+    actual = [(r.sample_id, r.m) for r in records]
+    if len(records) != 100 or len(set(actual)) != 100 or set(actual) != expected:
+        raise ValueError("Official tracing requires exactly 100 unique reconstructions: 20 vehicles x 5 densities; missing, duplicate or unexpected settings")
+    for rec in records:
+        if rec.method != "B_Periodic_Cubic_Spline" or rec.q != 4096 or rec.coordinate_system != "pixel":
+            raise ValueError("Official B metadata method/q/coordinate mismatch")
+    return {(r.sample_id, r.m): r.curve_xy for r in records}, origin
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--reference-root", default=None)
     ap.add_argument("--b-source", default=None,
-                    help="member B delivery to cross-check reconstructions against")
-    ap.add_argument("--no-curves", action="store_true",
-                    help="diagnose A's contours only (skips the reconstruction check)")
+                    help="explicit official B predictions directory; default is the package official 100-curve input")
+    ap.add_argument("--out-dir", type=Path, help="optional diagnostic output directory (CSV, report and metadata)")
     args = ap.parse_args(argv)
 
     ds = Dataset(args.reference_root)
-    curves = {}
-    if not args.no_curves:
-        try:
-            for rec in b_adapter.load_b_predictions(args.b_source, dataset=ds):
-                curves[(rec.sample_id, rec.m)] = rec.curve_xy
-        except Exception as exc:
-            print(f"[artefacts] reconstruction cross-check skipped: {exc}")
+    curves, source = load_official_curves(ds, args.b_source)
 
     rows = []
     for s in ds.samples:
@@ -153,7 +168,8 @@ def main(argv=None) -> int:
                              f"(node pair {d['closest_node_pair_px']}px, "
                              f"{d['dist_to_whisker_px']}px from whisker)"
                              for d in v) if isinstance(v, list) else str(v))
-    out_csv = results_dir() / "tracing_artefacts.csv"
+    out_csv = (args.out_dir or results_dir()) / "tracing_artefacts.csv"
+    out_csv.parent.mkdir(parents=True, exist_ok=True)
     flat.to_csv(out_csv, index=False)
 
     aff = df[df["retraced_edges"] > 0]
@@ -238,8 +254,18 @@ def main(argv=None) -> int:
              "sampling nodes: a whisker only harms an interpolant when it drives two knots "
              "towards coincidence, because a cubic spline through near-duplicate knots can "
              "ring and form a tiny loop.")
-    p = reports_dir() / "tracing_artefacts.md"
+    p = (args.out_dir or reports_dir()) / "tracing_artefacts.md"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    L.insert(3, f"* official B source: `{source}`; grid validation: 20 vehicles x 5 densities = 100 unique settings (no archive fallback)")
     p.write_text("\n".join(L) + "\n", encoding="utf-8")
+    metadata = {"official_b_source": str(source), "reference_root": str(ds.root),
+                "n_vehicles": len(ds), "m_values": list(MS), "n_reconstructions": len(curves),
+                "complete_unique_grid": True,
+                "self_crossing_settings": [{"sample_id": sid, "m": int(m)} for sid, m, *_ in bad],
+                "input_sha256": {f.name: hashlib.sha256(f.read_bytes()).hexdigest()
+                                 for f in sorted(source.glob("*")) if f.is_file()}}
+    (out_csv.parent / "tracing_artefacts_metadata.json").write_text(
+        json.dumps(metadata, indent=2), encoding="utf-8")
     print(f"[artefacts] {len(aff)}/{len(ds)} contours carry a retraced whisker; "
           f"{len(bad)} reconstruction settings self-intersect")
     for sid, m, d, pts, dw in bad:

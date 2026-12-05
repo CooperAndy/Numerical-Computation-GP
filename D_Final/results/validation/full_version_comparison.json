@@ -1,0 +1,147 @@
+{
+  "n_official_settings": 200,
+  "n_method_csv_files": 16,
+  "all_match": true,
+  "absolute_numeric_tolerance": 1e-14,
+  "max_numeric_difference": 0.0,
+  "checks": [
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_flagged.csv",
+      "n_rows": 5,
+      "n_columns_compared": 37,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [
+        "eval_time_s"
+      ],
+      "passed": true
+    },
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_per_sample.csv",
+      "n_rows": 20,
+      "n_columns_compared": 5,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_raw.csv",
+      "n_rows": 100,
+      "n_columns_compared": 37,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [
+        "eval_time_s"
+      ],
+      "passed": true
+    },
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_reliability.csv",
+      "n_rows": 100,
+      "n_columns_compared": 25,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_summary.csv",
+      "n_rows": 5,
+      "n_columns_compared": 20,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/B_Periodic_Cubic_Spline/official_summary_overall.csv",
+      "n_rows": 1,
+      "n_columns_compared": 10,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/comparison/comparison_per_vehicle.csv",
+      "n_rows": 40,
+      "n_columns_compared": 4,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/comparison/comparison_raw.csv",
+      "n_rows": 200,
+      "n_columns_compared": 37,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [
+        "eval_time_s"
+      ],
+      "passed": true
+    },
+    {
+      "file": "results/official/comparison/comparison_summary.csv",
+      "n_rows": 10,
+      "n_columns_compared": 20,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/comparison/paired_statistics.csv",
+      "n_rows": 2,
+      "n_columns_compared": 14,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_flagged.csv",
+      "n_rows": 0,
+      "n_columns_compared": 37,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [
+        "eval_time_s"
+      ],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_per_sample.csv",
+      "n_rows": 20,
+      "n_columns_compared": 5,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_raw.csv",
+      "n_rows": 100,
+      "n_columns_compared": 37,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [
+        "eval_time_s"
+      ],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_reliability.csv",
+      "n_rows": 100,
+      "n_columns_compared": 25,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_summary.csv",
+      "n_rows": 5,
+      "n_columns_compared": 20,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    },
+    {
+      "file": "results/official/E_Periodic_Linear/official_summary_overall.csv",
+      "n_rows": 1,
+      "n_columns_compared": 10,
+      "max_numeric_difference": 0.0,
+      "excluded_columns": [],
+      "passed": true
+    }
+  ]
+}

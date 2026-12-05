@@ -60,14 +60,14 @@ Controlled analytic experiments complement the real-vehicle evaluation by examin
 | `Part_E/E_module/` | Linear interpolation baseline and computational cost experiments |
 | `NC_C_Dec03_E_Supplement/` | Error analysis report drafts and cross-module review documentation |
 
-`D_Final/` is the evaluation package for this repository. It contains the updated 20-vehicle reference data and the delivered B and E predictions used for the official comparison. Historical D material is documented in [the archive](D_Final/archive/README.md).
+`D_Final/` is the evaluation package for this repository. It contains the updated 20-vehicle reference data and the delivered B and E predictions used for the official comparison. It is the simplified academic submission, with [reproduction results](D_Final/REPRODUCTION_REPORT.md), [the simplification summary](D_Final/SIMPLIFICATION_SUMMARY.md), and [the D AI Use Declaration](D_Final/AI_USE.md). Earlier development material remains available in Git history.
 
 ## Reproducibility
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/CooperAndy/Numerical-Computation-GP.git
+git -c core.autocrlf=false clone https://github.com/CooperAndy/Numerical-Computation-GP.git
 cd Numerical-Computation-GP
 ```
 
