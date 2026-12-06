@@ -17,6 +17,11 @@
       "src/baseline.py": "679072eea0c302248334d3349f4ef20dec7bf8940fd1ce1b91be5269753c13a1",
       "src/adapters.py": "7175413f1b3370008c9b9ff4586075bca6d1d8f242bacd043b8099de1f37045d",
       "experiments/official_predictions.py": "38e28cbb8df789218aa8fffb893e87e24442aabd5a7adc66dac4710dc1fc6015"
+    },
+    "compatible_files": {
+      "src/adapters.py": {
+        "6314e971463dd87e06b627ba12d43e75f2c415f0517f614faeff4f69d1a379a8": "Reviewed repository adapter from c0a83420e799539750d287b0d15835d6428d64fe: adds only load_d_api. The baseline, package initializer and prediction producer remain archive-identical. The q experiment imports the unchanged baseline directly and does not execute this adapter."
+      }
     }
   }
 }

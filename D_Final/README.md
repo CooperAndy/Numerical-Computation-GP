@@ -30,12 +30,18 @@ Inputs are included: A's reference data in `data/reference/`, and 100 prediction
 
 ## Stability experiments
 
-The default run reads archived stability results for plotting. To rerun the 200 R-doubling checks and 18 q-doubling pairs, provide the original algorithm directories:
+The default run reads archived stability results for plotting. From `D_Final/`, rerun the full evaluation and both stability studies with:
 
 ```bash
-python run.py --stability --b-root /path/to/B_Delivery_to_D_updated --e-root /path/to/Part_E/E_module
+python run.py --stability --b-root ../B_Delivery_to_D_updated --e-root ../Part_E/E_module
 ```
 
-Use the matching original `B_Delivery_to_D_updated.zip` and `Part_E.zip` deliveries listed in [the source lock](configs/official_q_sources.lock.json). The repository's current E adapter differs from that lock and will fail the q source check. Preserve original file bytes when extracting or cloning.
+To rerun only the 18 q-doubling pairs without replacing archived results:
+
+```bash
+python experiments/official_q_stability.py --b-root ../B_Delivery_to_D_updated --e-root ../Part_E/E_module --out-dir reproduced/q_stability
+```
+
+[The source lock](configs/official_q_sources.lock.json) accepts the original deliveries and the reviewed repository E adapter. Algorithm files remain strictly hash-checked; actual source fingerprints are recorded in each run. Preserve file bytes when extracting or cloning.
 
 Further details: [metric definitions](reports/RESEARCH_NOTES.md), [recorded reproduction](REPRODUCTION_REPORT.md), [AI use](AI_USE.md).

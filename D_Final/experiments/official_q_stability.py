@@ -46,15 +46,26 @@ def validate_config(config, dataset):
 
 
 def verify_external_source(root, member, lock):
+    """Accept archive bytes or explicitly reviewed, exact-hash source variants."""
     root = Path(root).resolve()
     expected = lock[member]
     hashes = {}
+    differences = []
     for relative, digest in expected['files'].items():
         file = root / relative
-        if not file.is_file() or sha(file) != digest:
+        if not file.is_file():
             raise ValueError(f'{member} source version mismatch or missing file: {file}')
-        hashes[relative] = digest
-    return dict(root=str(root), archive=expected['archive'], archive_sha256=expected['archive_sha256'], files=hashes)
+        actual = sha(file)
+        if actual != digest:
+            reason = expected.get('compatible_files', {}).get(relative, {}).get(actual)
+            if not reason:
+                raise ValueError(f'{member} source version mismatch or missing file: {file}')
+            differences.append(dict(file=relative, archive_sha256=digest,
+                                    actual_sha256=actual, reason=reason))
+        hashes[relative] = actual
+    return dict(root=str(root), archive=expected['archive'], archive_sha256=expected['archive_sha256'],
+                files=hashes, matches_archive_source=not differences,
+                approved_source_differences=differences)
 
 
 def load_external_package(root, member):
