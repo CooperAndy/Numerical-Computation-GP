@@ -60,24 +60,92 @@ Controlled analytic experiments complement the real-vehicle evaluation by examin
 | `Part_E/E_module/` | Linear interpolation baseline and computational cost experiments |
 | `NC_C_Dec03_E_Supplement/` | Error analysis report drafts and cross-module review documentation |
 
-`D_Final/` is the evaluation package for this repository. It contains the updated 20-vehicle reference data and the delivered B and E predictions used for the official comparison. It is the simplified academic submission, with [reproduction results](D_Final/REPRODUCTION_REPORT.md), [the simplification summary](D_Final/SIMPLIFICATION_SUMMARY.md), and [the D AI Use Declaration](D_Final/AI_USE.md). Earlier development material remains available in Git history.
+## Setup
 
-## Reproducibility
-
-Clone the repository:
+Use Python 3.11.
 
 ```bash
 git -c core.autocrlf=false clone https://github.com/CooperAndy/Numerical-Computation-GP.git
 cd Numerical-Computation-GP
+python -m venv .venv
 ```
 
-The project is implemented in Python. Use `A_Delivery_updated/` for the 20-vehicle dataset, `B_Delivery_to_D_updated/` for the spline implementation used by C and E, and `D_Final/` for real-vehicle evaluation. D can reproduce the official comparison from its packaged inputs. E's commands also support generating fresh predictions from A and B and evaluating them with D. Module-specific dependencies and commands are listed below.
+Activate the environment:
 
-- [Module A — Data Preparation](A_Delivery_updated/README.md)
-- [Module B — Numerical Core](B_Delivery_to_D_updated/README.md)
-- [Module C — Error Analysis](C/README.md)
-- [Module D — Final Evaluation](D_Final/README.md)
-- [Module E — Baseline and Cost Analysis](Part_E/E_module/README.md)
+```powershell
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+```
+
+```bash
+# macOS / Linux
+source .venv/bin/activate
+```
+
+Install the shared dependencies for the commands below:
+
+```bash
+python -m pip install -r D_Final/requirements.txt
+```
+
+## Run the Modules
+
+Start each block from the repository root with the virtual environment activated. Data and saved predictions are already included.
+
+### A: Data preparation and sampling
+
+```bash
+python A_Delivery_updated/qa_validate.py
+```
+
+Checks the 20 images, masks, contours, transforms and sampling nodes. Data source and preparation details: [A README](A_Delivery_updated/README.md).
+
+### B: Spline reconstruction and core validation
+
+```bash
+cd B_Delivery_to_D_updated
+python -m tests.verify_b_core
+python -m experiments.reconstruct_for_d --a-delivery ../A_Delivery_updated --output reproduced
+cd ..
+```
+
+Writes regenerated curves and validation records to `B_Delivery_to_D_updated/reproduced/`. Details: [B README](B_Delivery_to_D_updated/README.md).
+
+### C: Analytic convergence and conditioning
+
+```bash
+python -m unittest discover -s C/tests -v
+python C/run_all.py
+```
+
+Writes tables, figures and the run summary to `C/results/`, `C/figures/` and `C/reports/`. Details: [C README](C/README.md).
+
+### D: Vehicle evaluation and reliability
+
+```bash
+cd D_Final
+python -m pytest
+python run.py
+cd ..
+```
+
+Evaluates the included predictions for 20 vehicles, five knot counts and two methods (200 settings), then regenerates statistics, geometry diagnostics and figures.
+
+Outputs are saved in `D_Final/results/`, `D_Final/reports/` and `D_Final/figures/`. For optional q/R stability reruns, see the [evaluation instructions](D_Final/README.md#stability-experiments).
+
+### E: Linear baseline and computational cost
+
+```bash
+cd Part_E/E_module
+python run.py validate
+python run.py cost --b-root ../../B_Delivery_to_D_updated
+python run.py analytic --b-root ../../B_Delivery_to_D_updated
+python run.py vehicle-timing --a-root ../../A_Delivery_updated --b-root ../../B_Delivery_to_D_updated --d-root ../../D_Final
+python run.py figures
+cd ../..
+```
+
+Writes timing and accuracy tables to `Part_E/E_module/results/raw/` and figures to `results/figures/` within that module. For fresh linear predictions and evaluation, see the [E README](Part_E/E_module/README.md).
 
 ## Course Connections
 
@@ -90,20 +158,8 @@ The project applies concepts from Numerical Computation, particularly:
 - Condition numbers and numerical stability
 - Computational complexity and operation counts
 
-## Dataset and References
+## Data and AI Use
 
-The vehicle images and annotations originate from the TU Darmstadt Database distributed through the PASCAL Object Recognition Database Collection.
+Dataset: TU Darmstadt Database, distributed through PASCAL. Acquisition and citation details: [source provenance](A_Delivery_updated/SOURCE_PROVENANCE.md).
 
-Dataset provenance and sample selection criteria are documented in `A_Delivery_updated/`.
-
-**Reference**
-
-B. Leibe, A. Leonardis, and B. Schiele. Combined Object Categorization and Segmentation with an Implicit Shape Model. Workshop on Statistical Learning in Computer Vision, 2004.
-
-## AI Use
-
-Module-level AI assistance is documented in the corresponding source files and supporting documents where applicable. The final project report will include the team-approved AI Use Declaration in accordance with the course requirements.
-
----
-
-Developed as part of the 2026 Numerical Computation Group Project at Beijing Normal–Hong Kong Baptist University.
+AI assistance is documented in source comments and module READMEs, with separate [D](D_Final/AI_USE.md) and [E](Part_E/E_module/AI_USE.md) declarations.
